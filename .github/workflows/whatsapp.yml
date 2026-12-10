@@ -1,0 +1,62 @@
+name: VLSI Physical Design WhatsApp Community Bot
+on:
+  schedule:
+    - cron: '0 4 * * *'    # 9:30 AM IST — Morning Concept Q&A
+    - cron: '0 14 * * *'   # 7:30 PM IST — Evening Quiz MCQ
+    - cron: '30 16 * * *'  # 10:00 PM IST — Answer Reveal & Explanation
+  workflow_dispatch:
+    inputs:
+      post_type:
+        description: 'Post type (qa, quiz, or reveal)'
+        required: true
+        default: 'qa'
+        type: choice
+        options:
+          - qa
+          - quiz
+          - reveal
+
+permissions:
+  contents: write
+
+jobs:
+  post-whatsapp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install google-genai requests
+      - name: Run WhatsApp Community Post
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WA_TOKEN: ${{ secrets.WA_TOKEN }}
+          WA_TARGET_ID: ${{ secrets.WA_TARGET_ID }}
+          INPUT_TYPE: ${{ github.event.inputs.post_type }}
+          CRON_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$INPUT_TYPE" != "" ]; then
+            WA_POST_TYPE="$INPUT_TYPE"
+          elif [ "$CRON_SCHEDULE" = "0 14 * * *" ]; then
+            WA_POST_TYPE="quiz"
+          elif [ "$CRON_SCHEDULE" = "30 16 * * *" ]; then
+            WA_POST_TYPE="reveal"
+          else
+            WA_POST_TYPE="qa"
+          fi
+          export WA_POST_TYPE
+          python vlsi_whatsapp_bot.py
+      - name: Save Quiz & History State
+        run: |
+          git config user.name "VLSI Community Bot"
+          git config user.email "vlsi-bot@https://github.com"
+          for f in wa_history.txt last_wa_quiz.json; do
+            if [ -f "$f" ]; then
+              git add "$f"
+            fi
+          done
+          git commit -m "Update VLSI WhatsApp quiz & history" || echo "Nothing new to commit"
+          git pull --rebase
+          git push
