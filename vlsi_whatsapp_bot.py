@@ -40,7 +40,7 @@ def broadcast(endpoint, target_ids, base_payload):
     for gid in target_ids:
         payload = dict(base_payload, to=gid)
         r = requests.post(f"{BASE_URL}/{endpoint}", headers=HEADERS, json=payload, timeout=25)
-        print(f"Sent to {gid}: {r.status_code} {r.text[:120]}", flush=True)
+        print(f"Sent ({endpoint}) to {gid}: {r.status_code} {r.text[:140]}", flush=True)
         time.sleep(3)
 
 def build_topic_card_image(badge, title, bullets, out_path="vlsi_topic_card.png"):
@@ -103,22 +103,31 @@ if POST_TYPE == "reveal":
 
 elif POST_TYPE == "quiz":
     prompt = f"""Create 1 tricky ASIC Physical Design interview MCQ on '{topic}'. Avoid repeating: {past_q[-10:]}.
-Return ONLY valid JSON: {{"question": "concise technical question", "options": ["A) ...", "B) ...", "C) ...", "D) ..."], "correct_option": "B) ...", "explanation": "3-line practical physical design explanation"}}"""
+IMPORTANT: Keep "question" under 190 characters and each option in "options" under 85 characters so it fits cleanly inside a native WhatsApp Poll.
+Return ONLY valid JSON: {{"question": "...", "options": ["A) ...", "B) ...", "C) ...", "D) ..."], "correct_option": "B) ...", "explanation": "3-line practical physical design explanation"}}"""
     data = ask_gemini(prompt)
     json.dump(data, open("last_wa_quiz.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     with open("wa_history.txt", "a", encoding="utf-8") as hf:
         hf.write(data["question"] + "\n")
 
-    opts_block = "\n".join(data["options"][:4])
-    msg = (
-        f"*🧠 VLSI PHYSICAL DESIGN DAILY QUIZ*\n"
-        f"_Topic: {topic.split(':')[0].strip()}_\n\n"
-        f"*Q:* {data['question']}\n\n"
-        f"{opts_block}\n\n"
-        f"👇 *Test yourself! Answer drops tonight at 10:00 PM IST.*\n"
-        f"🌐 Complete PD concepts & TCL guides: https://vlsiphysicaldesignocean.com"
-    )
-    broadcast("messages/text", TWO_QUIZ_GROUPS, {"body": msg})
+    poll_title = f"🧠 VLSI PD Quiz ({topic.split(':')[0].strip()}):\n{data['question']}"[:250]
+    clean_options = [opt[:95] for opt in data["options"][:4]]
+
+    for gid in TWO_QUIZ_GROUPS:
+        poll_payload = {
+            "to": gid,
+            "title": poll_title,
+            "options": clean_options,
+            "count": 1
+        }
+        r = requests.post(f"{BASE_URL}/messages/poll", headers=HEADERS, json=poll_payload, timeout=25)
+        print(f"Poll sent to {gid}: {r.status_code} {r.text[:140]}", flush=True)
+        # Fallback to formatted text MCQ if a specific group rejects native polls
+        if r.status_code != 200:
+            opts_block = "\n".join(clean_options)
+            fallback_msg = f"*{poll_title}*\n\n{opts_block}\n\n👇 _Answer drops tonight at 10:00 PM IST!_"
+            requests.post(f"{BASE_URL}/messages/text", headers=HEADERS, json={"to": gid, "body": fallback_msg}, timeout=25)
+        time.sleep(3)
 
 else:
     prompt = f"""Explain 1 core ASIC Physical Design concept on '{topic}' for VLSI engineers. Avoid repeating: {past_q[-10:]}.
