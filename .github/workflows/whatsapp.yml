@@ -1,9 +1,9 @@
 name: VLSI Physical Design WhatsApp Community Bot
 on:
   schedule:
-    - cron: '0 4 * * *'    # 9:30 AM IST — Morning Visual Topic Card Image + Website CTA
-    - cron: '0 14 * * *'   # 7:30 PM IST — Evening Quiz MCQ
-    - cron: '30 16 * * *'  # 10:00 PM IST — Answer Reveal & Explanation
+    - cron: '0 4 * * *'    # 9:30 AM IST — Topic Card Image to ALL 3 Groups
+    - cron: '0 14 * * *'   # 7:30 PM IST — Evening Quiz MCQ to BOTH Groups
+    - cron: '30 16 * * *'  # 10:00 PM IST — Answer Reveal to BOTH Groups
   workflow_dispatch:
     inputs:
       post_type:
@@ -34,6 +34,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           WA_TOKEN: ${{ secrets.WA_TOKEN }}
           WA_TARGET_ID: ${{ secrets.WA_TARGET_ID }}
+          WA_QUIZ_TARGET_IDS: ${{ secrets.WA_QUIZ_TARGET_IDS }}
           INPUT_TYPE: ${{ github.event.inputs.post_type }}
           CRON_SCHEDULE: ${{ github.event.schedule }}
         run: |
@@ -59,4 +60,3 @@ jobs:
           done
           git commit -m "Update VLSI WhatsApp quiz & history" || echo "Nothing new to commit"
           git pull --rebase
-          git push
