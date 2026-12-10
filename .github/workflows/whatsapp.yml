@@ -1,18 +1,18 @@
 name: VLSI Physical Design WhatsApp Community Bot
 on:
   schedule:
-    - cron: '0 4 * * *'    # 9:30 AM IST — Morning Concept Q&A
+    - cron: '0 4 * * *'    # 9:30 AM IST — Morning Visual Topic Card Image + Website CTA
     - cron: '0 14 * * *'   # 7:30 PM IST — Evening Quiz MCQ
     - cron: '30 16 * * *'  # 10:00 PM IST — Answer Reveal & Explanation
   workflow_dispatch:
     inputs:
       post_type:
-        description: 'Post type (qa, quiz, or reveal)'
+        description: 'Post type (topic_card, quiz, or reveal)'
         required: true
-        default: 'qa'
+        default: 'topic_card'
         type: choice
         options:
-          - qa
+          - topic_card
           - quiz
           - reveal
 
@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install dependencies
-        run: pip install google-genai requests
+        run: pip install google-genai requests pillow
       - name: Run WhatsApp Community Post
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -44,7 +44,7 @@ jobs:
           elif [ "$CRON_SCHEDULE" = "30 16 * * *" ]; then
             WA_POST_TYPE="reveal"
           else
-            WA_POST_TYPE="qa"
+            WA_POST_TYPE="topic_card"
           fi
           export WA_POST_TYPE
           python vlsi_whatsapp_bot.py
