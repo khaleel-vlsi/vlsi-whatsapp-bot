@@ -1,0 +1,14 @@
+{
+  "question": "What happens to the threshold voltage ($V_{th}$) of a FinFET when temperature increases from 25°C to 125°C?",
+  "options": [
+    "A) Vth increases due to higher bandgap energy",
+    "B) Vth decreases due to higher intrinsic carrier concentration ($n_i$)",
+    "C) Vth remains constant because mobility drops",
+    "D) Vth decreases due to oxide thinning"
+  ],
+  "correct_option": "B) Vth decreases due to higher intrinsic carrier concentration ($n_i$)",
+  "why_wrong": "Engineers often confuse the temperature coefficient of carrier mobility with that of $V_{th}$, incorrectly assuming mobility degradation dominates.",
+  "explanation": "As temperature rises, $n_i$ increases exponentially, reducing the surface potential required for strong inversion. In STA (Tempus/PrimeTime), this negative $V_{th}$ shift accelerates leakage (I_off) at high temperatures. In PnR, it degrades setup timing due to increased subthreshold conduction.",
+  "topic_num": 1,
+  "badge": "FOUNDATIONS"
+}

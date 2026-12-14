@@ -1,0 +1,3506 @@
+{
+  "generated_at": "2026-12-14T02:47:41.379759+00:00",
+  "total_topics": 500,
+  "topics": [
+    {
+      "id": 1,
+      "badge": "FOUNDATIONS",
+      "topic": "Intrinsic and Extrinsic Semiconductor Physics in CMOS Technology",
+      "card_done": false,
+      "quiz_done": true
+    },
+    {
+      "id": 2,
+      "badge": "FOUNDATIONS",
+      "topic": "Energy Band Diagrams and Fermi Level Modulation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 3,
+      "badge": "FOUNDATIONS",
+      "topic": "Carrier Drift, Diffusion, and Velocity Saturation in Silicon",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 4,
+      "badge": "FOUNDATIONS",
+      "topic": "MOSFET Capacitance Components and C-V Characteristics",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 5,
+      "badge": "FOUNDATIONS",
+      "topic": "Threshold Voltage Tuning via Ion Implantation and Body Effect",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 6,
+      "badge": "FOUNDATIONS",
+      "topic": "Subthreshold Conduction and Leakage Mechanisms in Nanometer CMOS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 7,
+      "badge": "FOUNDATIONS",
+      "topic": "First-Order MOSFET DC Operating Equations and Regions of Operation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 8,
+      "badge": "FOUNDATIONS",
+      "topic": "Second-Order CMOS Effects: Channel Length Modulation and DIBL",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 9,
+      "badge": "FOUNDATIONS",
+      "topic": "CMOS Inverter VTC (Voltage Transfer Characteristic) and Noise Margins",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 10,
+      "badge": "FOUNDATIONS",
+      "topic": "Dynamic Power, Static Power, and Short-Circuit Power Dissipation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 11,
+      "badge": "FOUNDATIONS",
+      "topic": "Propagation Delay Modeling Using the Elmore Delay Approach",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 12,
+      "badge": "FOUNDATIONS",
+      "topic": "Logical Effort and Electrical Effort for Gate Sizing Optimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 13,
+      "badge": "FOUNDATIONS",
+      "topic": "Combinational vs. Sequential Logic Design and Metastability Mitigation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 14,
+      "badge": "FOUNDATIONS",
+      "topic": "Static CMOS Gate Design: Pull-Up (PMOS) and Pull-Down (NMOS) Topologies",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 15,
+      "badge": "FOUNDATIONS",
+      "topic": "Transmission Gates and Pass Transistor Logic Fundamentals",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 16,
+      "badge": "FOUNDATIONS",
+      "topic": "Dynamic CMOS Logic Structures: Domino and Zipper Logic",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 17,
+      "badge": "FOUNDATIONS",
+      "topic": "Latch vs. Flip-Flop Topologies and Clock-to-Q Timing Derivations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 18,
+      "badge": "FOUNDATIONS",
+      "topic": "Synchronous Design Principles and Clock Domain Crossing (CDC) Basics",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 19,
+      "badge": "FOUNDATIONS",
+      "topic": "Verilog HDL Syntax, Simulation Semantics, and Event-Driven Execution",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 20,
+      "badge": "FOUNDATIONS",
+      "topic": "Blocking vs. Non-Blocking Assignments in Verilog RTL",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 21,
+      "badge": "FOUNDATIONS",
+      "topic": "Combinational Logic Modeling Using Continuous Assignment and Always Blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 22,
+      "badge": "FOUNDATIONS",
+      "topic": "Sequential Logic Modeling: Synchronous vs. Asynchronous Resets",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 23,
+      "badge": "FOUNDATIONS",
+      "topic": "Finite State Machine (FSM) Coding Styles and Safe State Encoding",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 24,
+      "badge": "FOUNDATIONS",
+      "topic": "Parameterized RTL Design and Generate Constructs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 25,
+      "badge": "FOUNDATIONS",
+      "topic": "Tasks and Functions in Verilog for RTL Abstraction",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 26,
+      "badge": "FOUNDATIONS",
+      "topic": "Testbench Architecture: Stimulus Generation and Result Verification",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 27,
+      "badge": "FOUNDATIONS",
+      "topic": "RTL Synthesis Flow: Translation, Optimization, and Technology Mapping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 28,
+      "badge": "FOUNDATIONS",
+      "topic": "Boolean Optimization and Two-Level/Multi-Level Logic Minimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 29,
+      "badge": "FOUNDATIONS",
+      "topic": "Timing-Driven vs. Area-Driven Synthesis Constraints and Cost Functions",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 30,
+      "badge": "FOUNDATIONS",
+      "topic": "Datapath Extraction, Adder Architectures, and Multiplier Synthesis",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 31,
+      "badge": "FOUNDATIONS",
+      "topic": "Standard Cell Library Characterization and Liberty (.lib) File Format",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 32,
+      "badge": "FOUNDATIONS",
+      "topic": "Timing Arcs, Non-Linear Delay Models (NLDM), and CCS Models",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 33,
+      "badge": "FOUNDATIONS",
+      "topic": "Operating Conditions: PVT (Process, Voltage, Temperature) Corners",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 34,
+      "badge": "FOUNDATIONS",
+      "topic": "Static Timing Analysis (STA) Fundamentals and Slack Calculation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 35,
+      "badge": "FOUNDATIONS",
+      "topic": "Setup and Hold Time Violations and Clock Skew Impact",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 36,
+      "badge": "FOUNDATIONS",
+      "topic": "Design for Testability (DFT) Philosophy and Fault Models (Stuck-At, Transition)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 37,
+      "badge": "FOUNDATIONS",
+      "topic": "Controllability and Observability Metrics in Digital Circuits",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 38,
+      "badge": "FOUNDATIONS",
+      "topic": "Scan Chain Insertion, Scan Cells, and Design Rule Checking (DRC)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 39,
+      "badge": "FOUNDATIONS",
+      "topic": "Automatic Test Pattern Generation (ATPG) Principles and Coverage",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 40,
+      "badge": "FOUNDATIONS",
+      "topic": "Boundary Scan Architecture and IEEE 1149.1 JTAG Standard",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 41,
+      "badge": "FOUNDATIONS",
+      "topic": "Built-In Self-Test (BIST) for Memory (MBIST) and Logic (LBIST)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 42,
+      "badge": "FOUNDATIONS",
+      "topic": "Compression Techniques for Test Data Volume and Test Time Reduction",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 43,
+      "badge": "FOUNDATIONS",
+      "topic": "Power-Aware Design Basics: UPF (Unified Power Format) and Multi-Voltage Domains",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 44,
+      "badge": "FOUNDATIONS",
+      "topic": "Clock Gating Circuitry and Glitch-Free Enable Logic",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 45,
+      "badge": "FOUNDATIONS",
+      "topic": "Electrostatic Discharge (ESD) Protection and I/O Pad Ring Design",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 46,
+      "badge": "FOUNDATIONS",
+      "topic": "Latch-Up Mechanism and Prevention Techniques in Bulk CMOS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 47,
+      "badge": "FOUNDATIONS",
+      "topic": "Signal Integrity Basics: Crosstalk, Noise Immunity, and Capacitive Coupling",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 48,
+      "badge": "FOUNDATIONS",
+      "topic": "Interconnect Scaling, RC Parasitics, and Wire Delay Dominance",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 49,
+      "badge": "FOUNDATIONS",
+      "topic": "Foundry Design Rules (DRC/LVC) and Process Antenna Effect Mitigation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 50,
+      "badge": "FOUNDATIONS",
+      "topic": "Introduction to the ASIC Physical Design Flow from RTL to GDSII",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 51,
+      "badge": "TIMING & STA",
+      "topic": "Advanced OCV (AOCV) derate application methodology in PrimeTime",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 52,
+      "badge": "TIMING & STA",
+      "topic": "Parametric On-Chip Variation (POCV) statistical modeling and signoff in Tempus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 53,
+      "badge": "TIMING & STA",
+      "topic": "Clock Pessimism Removal (CRPR) mechanics and handling of common paths in STA",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 54,
+      "badge": "TIMING & STA",
+      "topic": "Crosstalk delay analysis and Delta-Delay calculation methodologies",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 55,
+      "badge": "TIMING & STA",
+      "topic": "Crosstalk noise (glitch) analysis and functional noise failure criteria",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 56,
+      "badge": "TIMING & STA",
+      "topic": "Setup time violation debugging strategies in advanced FinFET nodes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 57,
+      "badge": "TIMING & STA",
+      "topic": "Hold time violation fixing techniques using buffer insertion and cell swapping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 58,
+      "badge": "TIMING & STA",
+      "topic": "Multi-Corner Multi-Mode (MCMM) scenario setup and optimization in signoff tools",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 59,
+      "badge": "TIMING & STA",
+      "topic": "On-Chip Variation (OCV) history from flat derates to AOCV and POCV",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 60,
+      "badge": "TIMING & STA",
+      "topic": "Advanced timing derate (BPR/AOCV) table generation using characterization data",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 61,
+      "badge": "TIMING & STA",
+      "topic": "Clock Reconvergence Pessimism Removal (CRPR) algorithms for complex loops",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 62,
+      "badge": "TIMING & STA",
+      "topic": "Impact of AOCV depth and distance parameters on timing signoff closure",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 63,
+      "badge": "TIMING & STA",
+      "topic": "Statistical Static Timing Analysis (SSTA) fundamentals vs. traditional STA",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 64,
+      "badge": "TIMING & STA",
+      "topic": "Managing false paths, multicycle paths, and clock groups in complex designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 65,
+      "badge": "TIMING & STA",
+      "topic": "Timing constraints validation using SDC linting and consistency checks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 66,
+      "badge": "TIMING & STA",
+      "topic": "Asynchronous clock domain crossings (CDC) and STA interaction with synchronizers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 67,
+      "badge": "TIMING & STA",
+      "topic": "Design for Test (DFT) timing signoff considerations during shift and capture",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 68,
+      "badge": "TIMING & STA",
+      "topic": "Low-power design timing: Power Domain (UPF/CPF) level shifters and isolation cells",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 69,
+      "badge": "TIMING & STA",
+      "topic": "Managing voltage drop (IR-drop) impact on signoff timing using vectorless/vector-based STA",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 70,
+      "badge": "TIMING & STA",
+      "topic": "Thermal-aware timing signoff and junction temperature variation effects",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 71,
+      "badge": "TIMING & STA",
+      "topic": "PrimeTime Tcl scripting for automated timing exception and violation reporting",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 72,
+      "badge": "TIMING & STA",
+      "topic": "Tempus timing signoff flow integration with Innovus place and route",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 73,
+      "badge": "TIMING & STA",
+      "topic": "Handling half-cycle paths and negative-edge triggered registers in STA",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 74,
+      "badge": "TIMING & STA",
+      "topic": "Deriving effective capacitance (ECAP) models for accurate interconnect delay calculation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 75,
+      "badge": "TIMING & STA",
+      "topic": "Advanced waveform propagation modeling in PrimeTime for non-linear delays (NLDM/CCS/ECSM)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 76,
+      "badge": "TIMING & STA",
+      "topic": "On-chip variation (OCV) reduction techniques through local vs. global derates",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 77,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing timing degradation due to electromigration and wire self-heating",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 78,
+      "badge": "TIMING & STA",
+      "topic": "Managing clock jitter, phase error, and uncertainty in high-speed interfaces",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 79,
+      "badge": "TIMING & STA",
+      "topic": "Timing closure strategies for high-frequency PLL and DLL generated clocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 80,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing data-dependent crosstalk noise and aggressor-victim alignment",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 81,
+      "badge": "TIMING & STA",
+      "topic": "Optimizing setup and hold margins for source-synchronous interfaces (DDR/LPDDR)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 82,
+      "badge": "TIMING & STA",
+      "topic": "Handling transparent latches and time-borrowing analysis in STA",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 83,
+      "badge": "TIMING & STA",
+      "topic": "PrimeTime SI (Signal Integrity) correlation flow with foundry SPICE simulations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 84,
+      "badge": "TIMING & STA",
+      "topic": "Debugging path-based analysis (PBA) vs. graph-based analysis (GBA) pessimism",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 85,
+      "badge": "TIMING & STA",
+      "topic": "Implementing and verifying boundary-scan (IEEE 1149.1) timing constraints",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 86,
+      "badge": "TIMING & STA",
+      "topic": "Addressing hold violations introduced during Engineering Change Order (ECO) fixing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 87,
+      "badge": "TIMING & STA",
+      "topic": "Statistical OCV (SOCV) coefficient generation and validation against Monte Carlo",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 88,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing multi-cycle path relaxation techniques for complex DSP pipelines",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 89,
+      "badge": "TIMING & STA",
+      "topic": "Managing timing signoff for partitioned Hierarchical designs (Block-level to Top-level)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 90,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing IO timing budgets and board-level trace delay integration in SDC",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 91,
+      "badge": "TIMING & STA",
+      "topic": "Impact of FinFET self-heating and layout-dependent effects (LDE) on path timing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 92,
+      "badge": "TIMING & STA",
+      "topic": "Validating ECO changes using PrimeTime ECO guidance and functional equivalence",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 93,
+      "badge": "TIMING & STA",
+      "topic": "Advanced SI mitigation techniques: shielding, spacing, and buffer insertion",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 94,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing sub-nanosecond clock tree latency and skew trade-offs in low-power chips",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 95,
+      "badge": "TIMING & STA",
+      "topic": "Tempus signoff timing ECO generation and implementation flow",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 96,
+      "badge": "TIMING & STA",
+      "topic": "Handling dynamic IR-drop aware STA using RedHawk-Tempus integration",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 97,
+      "badge": "TIMING & STA",
+      "topic": "Mitigating setup failures in high-fanout nets using trunk-buffering and duplication",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 98,
+      "badge": "TIMING & STA",
+      "topic": "Analyzing timing risks in gated clock architectures and enable-generation logic",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 99,
+      "badge": "TIMING & STA",
+      "topic": "Statistical OCV (SOCV) sigma value selection for high-yield silicon signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 100,
+      "badge": "TIMING & STA",
+      "topic": "Advanced PrimeTime ECO turnaround time optimization for large-scale SoCs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 101,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Sanity checking input DEF and LEF files prior to floorplanning",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 102,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Validating netlist connectivity and top-level pin matching during floorplan import",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 103,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Resolving floorplan overlap and boundary violations in early sanity checks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 104,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Macro placement strategies for data-path vs. control-logic dominance",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 105,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Aligning hard macros to the manufacturing routing grid to prevent off-grid errors",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 106,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing macro orientation to minimize channel congestion and pin access bottlenecks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 107,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Establishing optimal halo and blockage distances around memory macros",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 108,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Implementing soft and hard placement blockages around sensitive analog IPs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 109,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Managing routing channel widths between adjacent macro rows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 110,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Analyzing static IR drop sensitivities in high-density macro clusters",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 111,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Dynamic IR drop mitigation techniques using distributed decoupling capacitors ( decaps )",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 112,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Power grid co-design and mesh optimization for multi-voltage domain floorplans",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 113,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Analyzing power switch placement and granularity for Always-On (AON) power domains",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 114,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Evaluating standard cell rail utilization and resistance impact on local IR drop",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 115,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Setting up Voltus power integrity flows for vector-less and vector-driven analysis",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 116,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Correlating dynamic IR drop results with switching activity interchange format ( SAIF ) files",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 117,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Debugging Voltus hotspot reports and identifying high-resistance power network bottlenecks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 118,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing power pad distribution and ESD clamp placement to reduce global IR drop",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 119,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "StarRC extraction setup for advanced FinFET nodes including multi-patterning effects",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 120,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Configuring StarRC command files for accurate 3D interconnect capacitance modeling",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 121,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Handling distributed StarRC extraction runs for massive full-chip designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 122,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Validating extracted RC netlists ( SPEF ) against physical layout changes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 123,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Managing StarRC process corners ( RC min/max ) for signoff timing closure",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 124,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Floorplanning for butt-jointed memory arrays to minimize interface routing overhead",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 125,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing top-level power ring widths based on current density limits",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 126,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Implementing power strap stitching across hierarchical block boundaries",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 127,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Analyzing electromigration ( EM ) violations in power mesh networks using Voltus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 128,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Handling substrate noise coupling through careful macro and guard-ring floorplanning",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 129,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Checking floorplan aspect ratios and utilization rates against target design metrics",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 130,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Integrating level shifters and isolation cells smoothly into power domain boundaries",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 131,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Automated macro placement algorithms versus manual constraint-driven placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 132,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Minimizing clock skew through strategic central clock macro and PLL floorplanning",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 133,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Managing keep-out zones ( KOZs ) for through-silicon vias ( TSVs ) in 2.5D/3D IC floorplans",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 134,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Addressing voltage gradient issues across wide power domains in large SoCs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 135,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing decap cell allocation under macros to reclaim usable silicon area",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 136,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Using Voltus-Fi for transistor-level EM and IR drop analysis in custom analog blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 137,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Configuring StarRC temperature-aware extraction for thermal-induced resistance variations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 138,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Handling floating metal fills and their capacitive impact in StarRC extraction flows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 139,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Resolving power network shorts and opens during floorplan DRC sanity checks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 140,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing power bump ( C4 / micro-bump ) arrays for flip-chip floorplans",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 141,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Balancing routing congestion with power grid density in narrow channel regions",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 142,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Defining customized routing blockages over macros for upper-metal layer reservation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 143,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Validating power switch impedance and IR drop during peak in-rush current events",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 144,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Correlating StarRC netlist extraction with golden foundry rule decks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 145,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Implementing hierarchical floorplanning and bottom-up abstract generation ( .lib / Milkyway / LEF )",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 146,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Mitigating inductive ( L-di/dt ) noise through strategic power/ground pin interleaving",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 147,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Analyzing the impact of floorplan congestion on post-route timing correlation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 148,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Optimizing power network via stacks to prevent local resistance bottlenecks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 149,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Setting up multi-corner, multi-mode ( MCMM ) constraints for Voltus IR drop signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 150,
+      "badge": "FLOORPLAN & POWER",
+      "topic": "Automating floorplan sanity check scripts to catch boundary and pin-placement regressions early",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 151,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Mitigating global routing congestion through targeted standard cell spreading algorithms",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 152,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Optimizing feedthrough insertion during coarse placement to alleviate local congestion hotspots",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 153,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Cell padding strategies for signal integrity and thermal management in dense blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 154,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Dynamic cell inflation techniques based on pin density and routing blockages",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 155,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Balancing local versus global congestion metrics in mixed-VT placement engines",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 156,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Advanced NDR (Non-Default Rule) assignment methodologies for critical clock tree branches",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 157,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Managing crosstalk capacitance on high-fanout clock nets using shielding and double-spacing NDRs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 158,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing insertion delay variations through customized tapering and NDR transition rules",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 159,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Multi-layer routing strategies for top-level clock trunks to reduce resistance and skew",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 160,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Resolving DRC violations at macro-to-standard-cell boundaries using specialized NDR sets",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 161,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing global clock skew under PVT variations using advanced OCV reduction algorithms",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 162,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Mitigating on-chip variation (OCV) impact on clock trees through balanced H-tree topologies",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 163,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Managing local skew in high-frequency designs with localized mesh-tree hybrids",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 164,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Dynamic clock tree balancing considering IR-drop induced delay variations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 165,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Post-CTS clock buffer sizing and relocation to minimize regional skew gradients",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 166,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Leveraging useful skew for setup time optimization in timing-critical datapaths",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 167,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Iterative useful skew scheduling to resolve hold violations without adding delay buffers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 168,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Balancing useful skew trade-offs between setup margin gains and hold violation risks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 169,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Automated useful skew optimization algorithms for multi-corner multi-mode (MCMM) designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 170,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Managing clock-gating integrated cell placement to maximize useful skew benefits",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 171,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Macro-aware placement strategies to prevent routing blockage and minimize wirelength",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 172,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Soft and hard macro alignment techniques for optimal power delivery network (PDN) access",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 173,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Optimizing standard cell channel utilization around large memory and analog macros",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 174,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Placement-driven partitioning of hierarchical blocks for superior timing convergence",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 175,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing routing detour around irregularly shaped hard macros during initial placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 176,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Clock tree synthesis (CTS) optimization for low-power operation in mobile application processors",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 177,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing dynamic power consumption in clock networks through smart gating placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 178,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Multi-voltage domain clock tree synthesis and level-shifter placement considerations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 179,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Leakage power reduction in clock trees via high-VT buffer assignment during CTS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 180,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Dynamic voltage frequency scaling (DVFS) corner optimization during useful skew scheduling",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 181,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Floorplan-driven placement of power switches to avoid routing and congestion degradation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 182,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing IR-drop impact on clock tree latency through strategic tap cell distribution",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 183,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Decoupling capacitor (decaps) placement around high-frequency clock buffers to suppress noise",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 184,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Simultaneous placement and power grid integrity analysis for congested CPU blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 185,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Managing electromigration (EM) limits on upper-level clock mesh wires through proper sizing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 186,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Handling multiple supply voltage (MSV) boundaries during placement and legalization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 187,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Level shifter and isolation cell placement optimization for multi-domain interface logic",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 188,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Well-tap and substrate-tap placement automation in dense placement rows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 189,
+      "badge": "PLACEMENT & CTS",
+      "topic": "ESD protection cell placement and routing constraints for robust physical verification",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 190,
+      "badge": "PLACEMENT & CTS",
+      "topic": "FinFET-specific placement rules, including grid alignment and coloring constraints",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 191,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Machine learning-based congestion prediction and prevention during coarse placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 192,
+      "badge": "PLACEMENT & CTS",
+      "topic": "AI-driven clock tree topology generation for superior power-performance-area (PPA)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 193,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Reinforcement learning applications for optimal useful skew target distribution",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 194,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Fast placement legalizers for ultra-large-scale SoCs with millions of instances",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 195,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Handling complex timing exceptions (false paths, multi-cycle paths) during CTS optimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 196,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Optimizing asynchronous clock domain crossing (CDC) logic placement to minimize metastability",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 197,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Managing thermal hotspots through thermal-aware placement and buffer relocation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 198,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Design for Manufacturability (DFM) compliant placement and spacing optimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 199,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Minimizing lithographic hotspots via recommended metal fill and dummy cell insertion",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 200,
+      "badge": "PLACEMENT & CTS",
+      "topic": "Physical design closure methodologies for sub-7nm nodes focusing on placement and CTS interaction",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 201,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Advanced node detail routing strategies for sub-7nm FinFET designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 202,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Minimizing via resistance and managing via-ladder reliability in detail routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 203,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing multi-patterning coloring conflicts during automated detail routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 204,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Optimizing for EUV single-exposure compliance in dense routing channels",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 205,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Routing congestion mitigation techniques in high-utilization block designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 206,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling pin-access bottlenecks in complex standard cell architectures",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 207,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Mitigating antenna effects via automated diode insertion during routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 208,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Routing-stage antenna fixing through wire-length minimization and layer swapping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 209,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Post-route antenna fixing optimization without impacting critical path timing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 210,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Advanced antenna rule check (ARC) signoff closure for multi-voltage domains",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 211,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Systematic approach to resolving complex spacing and width DRC violations",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 212,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing off-grid and pattern-matching DRC errors in advanced nodes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 213,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Minimizing litho-friendly design (LFD) hotspots during physical layout signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 214,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Addressing metal fill induced DRC violations in high-frequency designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 215,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Comprehensive metal density signoff and floating metal mitigation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 216,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Resolving complex layout versus schematic (LVS) shorts and opens efficiently",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 217,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Debugging device parameter mismatches during hierarchical LVS signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 218,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing floating substrate and well tap LVS violations in dense arrays",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 219,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling dummy gate and dummy device extraction in advanced LVS flows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 220,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Resolving multi-patterning coloring and netlist connectivity mismatches in LVS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 221,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Equivalence checking (Formality) strategies for post-route synthesized logic",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 222,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling systematic combinational loops during gate-to-layout formal verification",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 223,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Debugging datapath and arithmetic logic equivalence failures in Formality",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 224,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing don't-touch logic and scan-chain reordering in physical equivalence check",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 225,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Resolving power intent (UPF) verification discrepancies during Formality signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 226,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Metal-only ECO (ECO routing) implementation for late-stage bug fixes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 227,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Logic ECO implementation minimizing routing congestion and spare cell usage",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 228,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Spare cell insertion methodologies for efficient post-mask ECO readiness",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 229,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Automated patch routing and resource reservation for anticipated ECO changes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 230,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Timing-driven and noise-aware ECO routing closure techniques",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 231,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Crosstalk-aware detail routing optimization for high-speed differential pairs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 232,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing electromigration (EM) constraints during power grid and signal routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 233,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Dynamic voltage drop (IR-drop) driven routing optimization and wire widening",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 234,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Routing strategies for clock mesh and hybrid CTS-mesh architectures",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 235,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Minimizing inductive effects and loop areas in high-frequency top-metal routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 236,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Routing techniques for ultra-low power designs with multiple power shut-off domains",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 237,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling floating island identification and mitigation in complex multi-voltage chips",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 238,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Advanced via pillar and stacked via optimization for reliability signoff",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 239,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing local interconnect layer (LI) routing constraints in FinFET and GAA nodes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 240,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Routing optimization for 3D ICs and through-silicon via (TSV) alignment",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 241,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Machine learning applications in predicting and resolving detail routing hotspots",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 242,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "AI-driven DRC closure and automated pattern violation repair",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 243,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Handling dummy fill insertion without impacting critical net capacitance",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 244,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing physical verification database scale (OASIS/GDSII) for multi-billion gate designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 245,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Hierarchical signoff closure methodologies for massive SoC designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 246,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Debugging multi-corner multi-mode (MCMM) timing degradation post-routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 247,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Optimizing routing for fin-grid and track-based placement grids",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 248,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Managing ESD protection device routing and parasitic resistance limits",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 249,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "Package-aware routing and redistribution layer (RDL) signoff for advanced packaging",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 250,
+      "badge": "ROUTING & SIGNOFF",
+      "topic": "End-to-end signoff closure flow integrating signoff timing, DRC, LVS, and antenna",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 251,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "ICC2 and Fusion Compiler TCL syntax differences and variable scoping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 252,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Initializing design databases in Fusion Compiler using read_verilog and read_lib",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 253,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Managing Milkyway to golden .ndm reference library conversion in ICC2",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 254,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Setting up multi-corner multi-mode (MCMM) scenarios using create_scenario and current_scenario",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 255,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Floorplanning basics: defining die area, core area, and aspect ratio in ICC2",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 256,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Creating and managing-site rows, core tracks, and power rails via initialize_floorplan",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 257,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Macro placement strategies and congestion mitigation using create_placement_blockage",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 258,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Soft and hard boundary constraints for hierarchical blocks in Fusion Compiler",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 259,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Defining power domain architectures using create_voltage_area and connect_pg_net",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 260,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Automatic and manual power mesh generation using synthesize_pg_nets",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 261,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging floating power pins and unconnected PG pins with check_pg_connectivity",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 262,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Pin assignment and pin guidance generation using set_pin_physical_constraints",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 263,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Global route-based congestion estimation using route_auto -congestion_driven",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 264,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Analyzing congestion maps and utilizing the congestion driver report_congestion",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 265,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Setting up logical and physical hierarchy boundaries with set_cell_location",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 266,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Coarse placement optimization using place_opt -congestion",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 267,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Legalizing standard cells and resolving overlap violations with legalizing commands",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 268,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "High-fanout synthesis (HFS) and net buffering strategies in ICC2",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 269,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Clock tree synthesis (CTS) configuration using synthesize_clock_trees",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 270,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Defining clock routing rules, non-default rules (NDR), and shielding in CTS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 271,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Post-CTS optimization and skew balancing using optimize_clock_tree",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 272,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Inter-clock delay (ICD) and pessimistic hold fixing during signoff correlation",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 273,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Routing stage setup and layer optimization using set_ignored_layers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 274,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Global routing, track assignment, and detail routing using route_eco and route_auto",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 275,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Antenna rule specification and automatic diode insertion using check_antenna",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 276,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Metal fill insertion and dummy metal density management using insert_metal_fill",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 277,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Design rule checking (DRC) and layout versus schematic (LVS) interface via StarRC and ICValidator",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 278,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "ECO implementation: reading and applying netlist changes with apply_eco_changes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 279,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Performing physical ECO routing and timing closure with route_eco",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 280,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Timing signoff correlation between ICC2/Fusion Compiler and PrimeTime",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 281,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Extracting SPEF parasitics within ICC2 using extract_model and extract_parasitics",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 282,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Querying design attributes using get_attribute and defining custom design attributes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 283,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Navigating design objects, collections, and iterators (get_cells, get_nets, get_pins)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 284,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging QoR regression between software revisions using report_qor and compare_qor",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 285,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Analyzing timing paths with report_timing, path groups, and slack histogram analysis",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 286,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Managing design states, checkpoints, and database saves using save_block and save_lib",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 287,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Using GUI debugging features: cross-probing schematics, layouts, and timing reports",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 288,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Handling physical verification violations directly inside the ICC2 layout window",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 289,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Resolving tie-high and tie-low cell connection issues using insert_tie_cells",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 290,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Managing spare cells and engineering change order (ECO) pads via create_spare_cells",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 291,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Power optimization techniques: clock gating insertion and multi-threshold voltage (Multi-Vth) swapping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 292,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Leakage and dynamic power reduction using set_power_opt_strategy",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 293,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Managing physical constraints for analog, mixed-signal, and custom blocks in FC",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 294,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Working with physical-only cells (tap cells, endcaps, well-taps) via add_tap_cells",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 295,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Debugging zero-slack and negative-slack paths during place_opt and route_opt",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 296,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Resolving routing shorts and opens interactively using edit_net and route_det_eco",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 297,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Analyzing IR-drop and electromigration (EM) metrics using Redhawk/PrimeRail integration in FC",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 298,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Optimizing total negative slack (TNS) and worst negative slack (WNS) using optimize_netlist",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 299,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Implementing concurrent clock and data (CCD) optimization in Fusion Compiler",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 300,
+      "badge": "ICC2 & FC FLOWS",
+      "topic": "Advanced lab debugging: resolving license failures, memory crashes, and TCL script errors in ICC2",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 301,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating multi-corner multi-mode (MCMM) scenario setup and optimization in Cadence Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 302,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Advanced TCL scripting techniques using Innovus dbGet for real-time design metrics extraction",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 303,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Executing hierarchical chip-level floorplanning and pin-assignment automation in Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 304,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Optimizing Top-Level Routing (TCR) congestion through advanced blockage management",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 305,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing automated power grid synthesis (PGS) and IR-drop mitigation strategies in Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 306,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Leveraging dbGet commands for dynamic cell density and utilization mapping during placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 307,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Managing inter-block routing resources and pin accessibility",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 308,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Executing GigaPlace optimization switches for ultra-high-density FinFET designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 309,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Resolving post-route setup and hold timing violations using native Innovus ECO engines",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 310,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Customizing Innovus NanoRoute extraction rules for signoff correlation with Quantus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 311,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Writing robust TCL wrappers for automated design health checks using dbGet",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 312,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Mitigating DFM yield detractors through integrated Litho-Friendly Design (LFD) in Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 313,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Optimizing power domains and UPF-driven power switch insertion in Innovus flows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 314,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Advanced clock tree synthesis (CTS) strategies for low-skew and low-power multi-corner designs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 315,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying routing layer utilization and hotspot detection via Innovus dbGet API",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 316,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Fine-tuning global routingers to prevent top-level routing grid blockages",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 317,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing concurrent clock and data optimization (CCD) to close tough setup paths",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 318,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Debugging timing correlation gaps between Innovus internal timing engine and Tempus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 319,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating metal fill insertion and density verification natively within Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 320,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Using dbGet to traverse the hierarchical netlist and extract specific instance attributes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 321,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Executing mixed-signal physical design flows and substrate noise isolation in Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 322,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Strategies for feedthrough insertion and timing closure across partitions",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 323,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Managing high-resistance via arrays and via-ladder optimization in advanced nodes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 324,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating spare gate insertion and engineering change order (ECO) preparation via scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 325,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying parasitic resistance and capacitance data directly from the Innovus database using dbGet",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 326,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing abutment and boundary-cell insertion for seamless macro stacking",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 327,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Balancing interconnect capacitance and delay in long global routes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 328,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Advanced congestion mitigation using customized placement and routing cost factors",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 329,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Executing signoff-driven physical verification (DRC/LVS) iteration loops inside Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 330,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Using dbGet to identify floating nets, unrouted pins, and disconnected power domains",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 331,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Optimizing multi-voltage designs with automated level shifter and isolation cell placement",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 332,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Effective planning of power/ground mesh structures at the chip level",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 333,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing custom placement halos and routing blockages for sensitive analog IPs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 334,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Leveraging Innovus native machine learning (ML) optimization features for PnR acceleration",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 335,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying timing slack and path endpoints programmatically with dbGet for custom reporting",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 336,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Minimizing wirelength and insertion delay for top-level clock trunks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 337,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Managing electro-migration (EM) constraints during detailed routing optimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 338,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating pad-ring design, bump assignment, and ESD protection cell integration",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 339,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Using dbGet to analyze cell orientation, mirroring, and placement coordinate mapping",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 340,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Resolving cross-talk and noise issues on critical long-distance nets",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 341,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing boundary scan chains and test logic insertion physical awareness",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 342,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Fine-tuning Innovus OCV and AOCV/POCV settings for realistic timing closure",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 343,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Querying net topologies and driver-receiver relationships using advanced dbGet syntax",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 344,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Strategies for handling complex abutted routing channels",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 345,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Automating the transition from block-level implementation to top-level assembly",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 346,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Mitigating fin-grid and grid-alignment violations in 5nm/3nm FinFET technologies",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 347,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Using dbGet for automated extraction and analysis of hierarchical bounding boxes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 348,
+      "badge": "INNOVUS FLOWS",
+      "topic": "TCR flow optimization: Dynamic resource allocation for congested datapath routing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 349,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Implementing robust ESD and antenna rule violation fixes during routing stages",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 350,
+      "badge": "INNOVUS FLOWS",
+      "topic": "Building a fully automated, lights-out Innovus PnR execution script from netlist to GDSII",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 351,
+      "badge": "TCL & LINUX",
+      "topic": "Automating IC Compiler II floorplan reporting using custom TCL procedures",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 352,
+      "badge": "TCL & LINUX",
+      "topic": "Writing Linux bash scripts to batch process PrimeTime static timing analysis reports",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 353,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM macro recording to rapidly convert Verilog port lists to TCL create_clock constraints",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 354,
+      "badge": "TCL & LINUX",
+      "topic": "Developing TCL utilities in Synopsys Design Compiler to query hierarchical cell paths",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 355,
+      "badge": "TCL & LINUX",
+      "topic": "Linux file manipulation pipelines (grep, awk, sed) for cleaning LVS netlist mismatch reports",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 356,
+      "badge": "TCL & LINUX",
+      "topic": "Customizing .vimrc with syntax highlighting and auto-completion for Synopsys TCL and SDC",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 357,
+      "badge": "TCL & LINUX",
+      "topic": "TCL-based automated ECO (Engineering Change Order) generation for metal-only fixes in Innovus",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 358,
+      "badge": "TCL & LINUX",
+      "topic": "Managing multi-gigabyte ASIC design databases across compute clusters using Linux SSH and screen/tmux",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 359,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM visual block mode to quickly format pin mapping tables into TCL array variables",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 360,
+      "badge": "TCL & LINUX",
+      "topic": "Extracting timing slack violations from Tempus reports using robust TCL regular expressions",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 361,
+      "badge": "TCL & LINUX",
+      "topic": "Linux performance tuning (top, htop, vmstat) for memory-intensive Place and Route jobs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 362,
+      "badge": "TCL & LINUX",
+      "topic": "Navigating large ASIC log files efficiently in GVIM using search patterns and bookmarks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 363,
+      "badge": "TCL & LINUX",
+      "topic": "Automating netlist power analysis workflows with Voltus via custom TCL shell wrappers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 364,
+      "badge": "TCL & LINUX",
+      "topic": "Linux file permission and permission group management for multi-user ASIC tapeout directories",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 365,
+      "badge": "TCL & LINUX",
+      "topic": "Creating reusable GVIM key mappings for inserting standard TCL error-handling blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 366,
+      "badge": "TCL & LINUX",
+      "topic": "Parsing SPEF parasitic files using custom TCL string manipulation scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 367,
+      "badge": "TCL & LINUX",
+      "topic": "Deploying LSF (Load Sharing Facility) submission scripts via Linux shell automation for parallel DRC runs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 368,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM's global command (:g) to refactor obsolete TCL commands across large constraint files",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 369,
+      "badge": "TCL & LINUX",
+      "topic": "Automating design rule check (DRC) waiver generation in Calibre using TCL post-processing scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 370,
+      "badge": "TCL & LINUX",
+      "topic": "Writing robust Linux find and xargs commands to purge old simulation and implementation run directories",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 371,
+      "badge": "TCL & LINUX",
+      "topic": "Leveraging GVIM tag files (ctags) for fast navigation through complex TCL procedure libraries",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 372,
+      "badge": "TCL & LINUX",
+      "topic": "Developing custom GUI panels in Synopsys tools using embedded TCL/Tk",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 373,
+      "badge": "TCL & LINUX",
+      "topic": "Monitoring EDA tool license availability and usage via automated Linux shell cron jobs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 374,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM split windows and diff mode to compare two revisions of a top-level SDC constraint file",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 375,
+      "badge": "TCL & LINUX",
+      "topic": "TCL scripting for automated clock tree synthesis (CTS) QoR metrics extraction and plotting",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 376,
+      "badge": "TCL & LINUX",
+      "topic": "Automating Git version control workflows for RTL and design database constraint tracking in Linux",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 377,
+      "badge": "TCL & LINUX",
+      "topic": "Writing custom GVIM syntax files for proprietary ASIC design rule formats",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 378,
+      "badge": "TCL & LINUX",
+      "topic": "Using TCL to query physical cell properties and geometries in Cadence Innovus canvas",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 379,
+      "badge": "TCL & LINUX",
+      "topic": "Analyzing Linux kernel ring buffer (dmesg) and system logs during EDA tool crashes and out-of-memory events",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 380,
+      "badge": "TCL & LINUX",
+      "topic": "Executing complex substitute (:s) regex commands in GVIM to transform pin names in TCL scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 381,
+      "badge": "TCL & LINUX",
+      "topic": "Automating DFT (Design for Test) scan chain insertion reporting using custom shell and TCL scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 382,
+      "badge": "TCL & LINUX",
+      "topic": "Optimizing disk I/O performance on Linux Network File Systems (NFS) for heavy EDA database writes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 383,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM expression register (=) to perform math calculations while writing floorplanning scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 384,
+      "badge": "TCL & LINUX",
+      "topic": "Developing TCL-based sanity checkers for pre-layout netlists before starting synthesis",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 385,
+      "badge": "TCL & LINUX",
+      "topic": "Automating the generation of multi-corner multi-mode (MCMM) scenarios using structured TCL loops",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 386,
+      "badge": "TCL & LINUX",
+      "topic": "Using Linux tar and gzip utilities efficiently for archiving and compressing completed tapeout databases",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 387,
+      "badge": "TCL & LINUX",
+      "topic": "Recording and replaying complex editing sequences in GVIM for rapid TCL list processing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 388,
+      "badge": "TCL & LINUX",
+      "topic": "Extracting dynamic power profiles from RTL simulation VCD/FSDB files using automated TCL flows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 389,
+      "badge": "TCL & LINUX",
+      "topic": "Writing Linux shell wrappers to automatically restart crashed or stalled Place and Route jobs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 390,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM's folding capabilities (:set foldmethod=indent) to organize nested TCL procedures",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 391,
+      "badge": "TCL & LINUX",
+      "topic": "Automating physical verification layout versus schematic (LVS) result parsing with TCL",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 392,
+      "badge": "TCL & LINUX",
+      "topic": "Managing environment variables and tool path switching using Linux modulefiles (Environment Modules)",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 393,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM insert mode completion (Ctrl+N / Ctrl+P) for accelerating TCL variable name typing",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 394,
+      "badge": "TCL & LINUX",
+      "topic": "TCL automation for automated pin placement optimization in hierarchical ASIC blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 395,
+      "badge": "TCL & LINUX",
+      "topic": "Using Linux diff, comm, and cmp utilities to debug discrepancies in synthesized gate-level netlists",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 396,
+      "badge": "TCL & LINUX",
+      "topic": "Writing custom GVIM operator mappings for quick commenting and uncommenting of TCL code blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 397,
+      "badge": "TCL & LINUX",
+      "topic": "Developing TCL scripts to automatically generate routing blockage regions around sensitive analog blocks",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 398,
+      "badge": "TCL & LINUX",
+      "topic": "Automating disk quota monitoring and cleanup alerts for ASIC project directories using Linux scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 399,
+      "badge": "TCL & LINUX",
+      "topic": "Using GVIM command-line history and redirection for executing external TCL linters and checkers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 400,
+      "badge": "TCL & LINUX",
+      "topic": "Building an end-to-end automated ASIC regression test runner combining Linux Makefiles and TCL scripts",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 401,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the complete ASIC physical design flow from RTL to GDSII.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 402,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the difference between a hard macro and a soft macro in floorplanning?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 403,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you determine the core utilization and aspect ratio during floorplanning?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 404,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are IR drop violations, and how do you mitigate dynamic and static IR drop?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 405,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the concept of Electromigration (EM) and how it affects metal routing.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 406,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is congestion in routing, and what are the techniques to resolve it?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 407,
+      "badge": "INTERVIEW PREP",
+      "topic": "How does Antenna effect occur during fabrication, and what are the solutions (e.g., diodes, metal jumping)?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 408,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Setup time and Hold time violations and how to fix them.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 409,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Clock Tree Synthesis (CTS), and what are the primary goals of CTS?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 410,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Useful Skew, and how is it used to fix setup violations?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 411,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain On-Chip Variation (OCV) and how Advanced On-Chip Variation (AOCV) / Parametric On-Chip Variation (POCV) models it.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 412,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is timing closure? Describe an iterative approach to achieve it.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 413,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are the differences between global routing, track assignment, and detailed routing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 414,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain Multi-Vt cells and their role in leakage and dynamic power optimization.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 415,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Power Intent (UPF/CPF), and how are power domains and level shifters defined?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 416,
+      "badge": "INTERVIEW PREP",
+      "topic": "When and why do you need isolation cells, retention registers, and level shifters?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 417,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Lithography-Friendly Design (LFD) and Design for Manufacturing (DFM) guidelines?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 418,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the purpose of filler cells, decap cells, and well-tap cells in physical design.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 419,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you handle Crosstalk delay and Crosstalk noise (glitch analysis) during SI-aware routing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 420,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the difference between MMMC (Multi-Mode Multi-Corner) analysis and single-corner analysis?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 421,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are via ladders and via doubling, and why are they important in advanced nodes?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 422,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the significance of Standard Cell Design rules (e.g., poly pitch, metal pitch, fin pitch in FinFET).",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 423,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you perform ECO (Engineering Change Order) implementation in physical design?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 424,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is Litho-Driven Routing and Self-Aligned Double/Quadruple Patterning (SADP/SAQP) in sub-7nm nodes?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 425,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the causes and fixes for Design Rule Checking (DRC) and Layout Versus Schematic (LVS) errors.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 426,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the impact of FinFET technology on standard cell layout and parasitic extraction?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 427,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you estimate power dissipation (dynamic vs. leakage) at the physical design stage?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 428,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is boundary scan and DFT (Design for Test) insertion impact on physical design and routing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 429,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the concept of decap (decoupling capacitor) allocation and its impact on power supply noise.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 430,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is electromigration budgeting and how do power grid analysis tools (like RedHawk) calculate it?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 431,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you handle multi-voltage designs with multiple power switches and power gating controllers?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 432,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the importance of clock gating in dynamic power reduction and its physical placement constraints.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 433,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the role of placeholder/spare cells in tapeout-ready netlists?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 434,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you manage thermal hotspots and Joule heating in advanced-node ICs?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 435,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are the challenges of routing high-speed differential pairs (e.g., SerDes, PCIe) in physical design?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 436,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the metrics you look at in a congestion map to identify routing bottlenecks.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 437,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the difference between a physical netlist and a logical netlist?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 438,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you optimize slew and transition time violations during post-route optimization?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 439,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is an Orca/Tap cell rule, and what happens if well taps are missing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 440,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the methodology of power grid (PG) mesh design and IR drop co-analysis.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 441,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is a feedthrough buffer, and when is it inserted during placement/routing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 442,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you handle design rule violations related to minimum metal density rules?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 443,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is StarRC or QRC extraction, and what is the difference between C-only, RC, and R-C-C extraction?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 444,
+      "badge": "INTERVIEW PREP",
+      "topic": "Explain the signoff timing closure process using PrimeTime or equivalent static timing analysis tools.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 445,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are metal fill (dummy metal) insertion techniques and their impact on parasitics and timing?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 446,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you approach hierarchical physical design (bottom-up vs. top-down approach)?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 447,
+      "badge": "INTERVIEW PREP",
+      "topic": "What is the significance of the GDSII, OASIS, and LEF/DEF formats in ASIC design?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 448,
+      "badge": "INTERVIEW PREP",
+      "topic": "How do you debug a sudden, unexplainable spike in leakage power post-route?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 449,
+      "badge": "INTERVIEW PREP",
+      "topic": "What are the physical design considerations for mitigating Single Event Upsets (SEUs) in radiation-tolerant designs?",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 450,
+      "badge": "INTERVIEW PREP",
+      "topic": "Walk through the checklist and signoff criteria (Tapeout checklist) required before releasing a database to the foundry.",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 451,
+      "badge": "CAREER & TOOLS",
+      "topic": "Tailoring ASIC Physical Design Resumes for ATS Scanners",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 452,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting Timing Closure Metrics Effectively on Resumes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 453,
+      "badge": "CAREER & TOOLS",
+      "topic": "Showcasing Scripting (Tcl/Python) Projects in Semiconductor CVs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 454,
+      "badge": "CAREER & TOOLS",
+      "topic": "Structuring Tapeout Experience for Senior Physical Design Roles",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 455,
+      "badge": "CAREER & TOOLS",
+      "topic": "Quantifying PnR Achievements: Metrics That Catch Hiring Manager Eyes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 456,
+      "badge": "CAREER & TOOLS",
+      "topic": "Crafting a Compelling Summary for Entry-Level Physical Design Engineers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 457,
+      "badge": "CAREER & TOOLS",
+      "topic": "Including Foundry-Specific Process Nodes (N7, N5, N3) on Resumes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 458,
+      "badge": "CAREER & TOOLS",
+      "topic": "Translating Academic VLSI Research into Industry-Ready CV Bullets",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 459,
+      "badge": "CAREER & TOOLS",
+      "topic": "Formatting EDA Tool Proficiencies (Innovus, ICC2, Fusion Compiler) for ATS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 460,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting Low-Power Design Methodologies (UPF/CPF) on Resumes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 461,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for Synopsys Certified Physical Design Professional Exams",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 462,
+      "badge": "CAREER & TOOLS",
+      "topic": "Cadence Virtuoso and Innovus Certification Preparation Strategies",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 463,
+      "badge": "CAREER & TOOLS",
+      "topic": "Mastering ARM Cortex-A Tapeout Case Studies for Technical Interviews",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 464,
+      "badge": "CAREER & TOOLS",
+      "topic": "Navigating the Semiconductor Job Market: Direct ATS Application Workflows",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 465,
+      "badge": "CAREER & TOOLS",
+      "topic": "Demystifying Job Descriptions: Mapping Keywords to Your Physical Design Portfolio",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 466,
+      "badge": "CAREER & TOOLS",
+      "topic": "Building a GitHub Portfolio for Open-Source VLSI and OpenROAD Projects",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 467,
+      "badge": "CAREER & TOOLS",
+      "topic": "Writing Impactful Cover Letters for Semiconductor Engineering Roles",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 468,
+      "badge": "CAREER & TOOLS",
+      "topic": "Structuring STAR Method Responses for Physical Design Behavioral Interviews",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 469,
+      "badge": "CAREER & TOOLS",
+      "topic": "Top 10 Tcl Scripting Interview Questions for ASIC PnR Engineers",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 470,
+      "badge": "CAREER & TOOLS",
+      "topic": "Mastering the STA (Static Timing Analysis) Technical Screening",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 471,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for Floorplanning and Partitioning Practical Assessments",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 472,
+      "badge": "CAREER & TOOLS",
+      "topic": "Common Pitfalls in ASIC Physical Design Resume Formatting",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 473,
+      "badge": "CAREER & TOOLS",
+      "topic": "Leveraging LinkedIn for Semiconductor and EDA Industry Networking",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 474,
+      "badge": "CAREER & TOOLS",
+      "topic": "Transitioning from DFT or Verification to Physical Design: Resume Strategy",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 475,
+      "badge": "CAREER & TOOLS",
+      "topic": "Transitioning from Analog Layout to Digital Physical Design CV Tips",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 476,
+      "badge": "CAREER & TOOLS",
+      "topic": "Showcasing ECO (Engineering Change Order) Execution on Your Resume",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 477,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting Signal Integrity and Crosstalk Closure in Experience Sections",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 478,
+      "badge": "CAREER & TOOLS",
+      "topic": "Documenting Physical Verification (DRC/LVC) Expertise for Job Applications",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 479,
+      "badge": "CAREER & TOOLS",
+      "topic": "Creating a Comprehensive Semiconductor Skills Matrix for ATS Optimization",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 480,
+      "badge": "CAREER & TOOLS",
+      "topic": "Handling NDA Constraints: How to Describe Proprietary Tapeouts on Resumes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 481,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for FinFET vs. GAA (Gate-All-Around) Technical Discussions",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 482,
+      "badge": "CAREER & TOOLS",
+      "topic": "Optimizing Resume Keywords for Advanced Packaging and Chiplet Design Roles",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 483,
+      "badge": "CAREER & TOOLS",
+      "topic": "Utilizing Job Board Alerts and Parsers to Beat the Semiconductor ATS",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 484,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for Mock EDA Tool Hands-on Assessments in Interviews",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 485,
+      "badge": "CAREER & TOOLS",
+      "topic": "Showcasing Power Distribution Network (PDN) and IR Drop Mitigation Skills",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 486,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting Multi-Voltage Domain and Level Shifter Placement Experience",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 487,
+      "badge": "CAREER & TOOLS",
+      "topic": "Packaging Clock Tree Synthesis (CTS) Achievements for Maximum Impact",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 488,
+      "badge": "CAREER & TOOLS",
+      "topic": "Writing Effective Resume Bullet Points for Hierarchical Design Planning",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 489,
+      "badge": "CAREER & TOOLS",
+      "topic": "Navigating Third-Party IP Integration Experience on Semiconductor CVs",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 490,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for Contractor vs. Permanent Physical Design Job Applications",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 491,
+      "badge": "CAREER & TOOLS",
+      "topic": "Certifications That Actually Matter in the ASIC/VLSI Industry",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 492,
+      "badge": "CAREER & TOOLS",
+      "topic": "Building an End-to-End RTL-to-GDSII Project Portfolio for Fresh Graduates",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 493,
+      "badge": "CAREER & TOOLS",
+      "topic": "Highlighting Formal Verification and LEC (Logic Equivalence Checking) Skills",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 494,
+      "badge": "CAREER & TOOLS",
+      "topic": "Demonstrating Yield Optimization and DFM Knowledge on Resumes",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 495,
+      "badge": "CAREER & TOOLS",
+      "topic": "Translating Foundry PDK Experience into ATS-Friendly Terminology",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 496,
+      "badge": "CAREER & TOOLS",
+      "topic": "Preparing for Principal and Staff Physical Design Leadership Interviews",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 497,
+      "badge": "CAREER & TOOLS",
+      "topic": "Effective Follow-Up Strategies Post-Semiconductor Technical Interview",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 498,
+      "badge": "CAREER & TOOLS",
+      "topic": "Evaluating Job Offers: Base, Stock, and Sign-on Bonuses in EDA/Semiconductors",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 499,
+      "badge": "CAREER & TOOLS",
+      "topic": "Continuous Learning: Keeping Your Physical Design Skillset Modern",
+      "card_done": false,
+      "quiz_done": false
+    },
+    {
+      "id": 500,
+      "badge": "CAREER & TOOLS",
+      "topic": "Creating an Executive-Level Portfolio for Director of VLSI Engineering Roles",
+      "card_done": false,
+      "quiz_done": false
+    }
+  ]
+}
