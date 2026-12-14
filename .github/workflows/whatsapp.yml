@@ -1,9 +1,9 @@
 name: VLSI Physical Design WhatsApp Community Bot
 on:
   schedule:
-    - cron: '0 4 * * *'    # 9:30 AM IST — Topic Card Image to ALL 3 Groups
-    - cron: '0 14 * * *'   # 7:30 PM IST — Evening Quiz MCQ to BOTH Groups
-    - cron: '30 16 * * *'  # 10:00 PM IST — Answer Reveal to BOTH Groups
+    - cron: '0 4 * * *'    # 9:30 AM IST — Visual Topic Card (#1 to #500) to ALL 3 Groups
+    - cron: '0 14 * * *'   # 7:30 PM IST — Interactive Poll Quiz (#1 to #500) to BOTH Groups
+    - cron: '30 16 * * *'  # 10:00 PM IST — Detailed Answer Reveal & Breakdown to BOTH Groups
   workflow_dispatch:
     inputs:
       post_type:
@@ -49,14 +49,17 @@ jobs:
           fi
           export WA_POST_TYPE
           python vlsi_whatsapp_bot.py
-      - name: Save Quiz & History State
+      - name: Save 500-Topic Queue, Quiz State & History
         run: |
+          rm -f *.png *.jpg
           git config user.name "VLSI Community Bot"
           git config user.email "vlsi-bot@https://github.com"
-          for f in wa_history.txt last_wa_quiz.json; do
+          for f in wa_500_topics.json wa_completed_archive.jsonl wa_history.txt last_wa_quiz.json; do
             if [ -f "$f" ]; then
+              echo "Staging $f"
               git add "$f"
             fi
           done
-          git commit -m "Update VLSI WhatsApp quiz & history" || echo "Nothing new to commit"
-          git pull --rebase
+          git commit -m "Update VLSI WhatsApp 500-topic queue & quiz state" || echo "Nothing new to commit"
+          git pull --rebase --autostash
+          git push
