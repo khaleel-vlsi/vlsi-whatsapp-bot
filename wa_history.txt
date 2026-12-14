@@ -1,2 +1,3 @@
 Essential TCL Commands for Floorplanning
 QUIZ #1/500 | FOUNDATIONS | What happens to the threshold voltage ($V_{th}$) of a FinFET when temperature increases from 25°C to 125°C?
+QUIZ #2/500 | FOUNDATIONS | What happens to the Fermi level ($E_F$) of a bulk p-type Si substrate when a positive gate voltage is applied in an NMOS?

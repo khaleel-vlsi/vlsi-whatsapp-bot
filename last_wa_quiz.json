@@ -1,14 +1,14 @@
 {
-  "question": "What happens to the threshold voltage ($V_{th}$) of a FinFET when temperature increases from 25°C to 125°C?",
+  "question": "What happens to the Fermi level ($E_F$) of a bulk p-type Si substrate when a positive gate voltage is applied in an NMOS?",
   "options": [
-    "A) Vth increases due to higher bandgap energy",
-    "B) Vth decreases due to higher intrinsic carrier concentration ($n_i$)",
-    "C) Vth remains constant because mobility drops",
-    "D) Vth decreases due to oxide thinning"
+    "A) Shifts upward toward the conduction band",
+    "B) Shifts downward toward the valence band",
+    "C) Remains constant while bands bend downward",
+    "D) Splits into quasi-Fermi levels due to inversion"
   ],
-  "correct_option": "B) Vth decreases due to higher intrinsic carrier concentration ($n_i$)",
-  "why_wrong": "Engineers often confuse the temperature coefficient of carrier mobility with that of $V_{th}$, incorrectly assuming mobility degradation dominates.",
-  "explanation": "As temperature rises, $n_i$ increases exponentially, reducing the surface potential required for strong inversion. In STA (Tempus/PrimeTime), this negative $V_{th}$ shift accelerates leakage (I_off) at high temperatures. In PnR, it degrades setup timing due to increased subthreshold conduction.",
-  "topic_num": 1,
+  "correct_option": "C) Remains constant while bands bend downward",
+  "why_wrong": "Engineers often confuse band bending with a change in the bulk Fermi level, forgetting $E_F$ is constant at thermal equilibrium.",
+  "explanation": "In thermal equilibrium, the Fermi level across the MOS stack is flat and constant. Applying a positive gate voltage causes electrostatic potential changes that bend the energy bands downward relative to $E_F$, reducing the hole concentration and eventually causing inversion.",
+  "topic_num": 2,
   "badge": "FOUNDATIONS"
 }
