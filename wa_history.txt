@@ -6,3 +6,4 @@ QUIZ #3/500 | FOUNDATIONS | In sub-micron FinFETs, what happens to the carrier d
 CARD #2/500 | FOUNDATIONS | Energy Bands and Fermi Level Modulation
 QUIZ #4/500 | FOUNDATIONS | Which MOSFET region exhibits the lowest total gate capacitance (Cgg) during a standard DC C-V sweep?
 CARD #3/500 | FOUNDATIONS | Silicon Carrier Transport and Velocity Saturation
+QUIZ #5/500 | FOUNDATIONS | How does applying a reverse body bias affect an NMOS transistor's threshold voltage ($V_{th}$) and subthreshold leakage?
