@@ -1,14 +1,14 @@
 {
-  "question": "In sub-micron FinFETs, what happens to the carrier drift velocity as the electric field drastically exceeds the critical saturation field?",
+  "question": "Which MOSFET region exhibits the lowest total gate capacitance (Cgg) during a standard DC C-V sweep?",
   "options": [
-    "A) Continues to increase linearly with the electric field",
-    "B) Saturates to a constant limit known as v_sat",
-    "C) Drops to zero due to carrier freeze-out",
-    "D) Oscillates infinitely based on lattice vibrations"
+    "A) Strong Inversion",
+    "B) Accumulation",
+    "C) Depletion",
+    "D) Weak Inversion"
   ],
-  "correct_option": "B) Saturates to a constant limit known as v_sat",
-  "why_wrong": "Engineers often incorrectly assume Ohm's Law (v = \\mu \\cdot E) holds indefinitely, forgetting that optical phonon scattering limits carrier speed at high fields.",
-  "explanation": "At high fields in scaled nodes, carrier velocity saturates (~1e7 cm/s in Si), capping drain current.\nThis velocity saturation directly degrades delay improvements predicted by simple constant-field scaling.\nAdvanced sign-off STA and PnR tools rely on empirical velocity saturation models to prevent pessimism.",
-  "topic_num": 3,
+  "correct_option": "C) Depletion",
+  "why_wrong": "Engineers often mistake accumulation or inversion for lowest capacitance due to oxide thickness, forgetting series depletion layer capacitance in depletion mode.",
+  "explanation": "In depletion, the gate oxide capacitance (Cox) is in series with the semiconductor depletion layer capacitance (Cdep), yielding the minimum total gate capacitance (Cgg = Cox * Cdep / (Cox + Cdep)). In accumulation and strong inversion, the depletion layer collapses, leaving only Cox.",
+  "topic_num": 4,
   "badge": "FOUNDATIONS"
 }
