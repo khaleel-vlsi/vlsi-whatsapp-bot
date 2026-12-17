@@ -8,3 +8,4 @@ QUIZ #4/500 | FOUNDATIONS | Which MOSFET region exhibits the lowest total gate c
 CARD #3/500 | FOUNDATIONS | Silicon Carrier Transport and Velocity Saturation
 QUIZ #5/500 | FOUNDATIONS | How does applying a reverse body bias affect an NMOS transistor's threshold voltage ($V_{th}$) and subthreshold leakage?
 CARD #4/500 | FOUNDATIONS | MOSFET Capacitance and C-V Characteristics
+QUIZ #6/500 | FOUNDATIONS | Which leakage component dominates in a 7nm FinFET sub-threshold region and scales exponentially with temperature and Vth?

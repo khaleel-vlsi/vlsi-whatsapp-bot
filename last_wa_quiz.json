@@ -1,14 +1,14 @@
 {
-  "question": "How does applying a reverse body bias affect an NMOS transistor's threshold voltage ($V_{th}$) and subthreshold leakage?",
+  "question": "Which leakage component dominates in a 7nm FinFET sub-threshold region and scales exponentially with temperature and Vth?",
   "options": [
-    "A) Decreases $V_{th}$ and increases leakage",
-    "B) Increases $V_{th}$ and decreases leakage",
-    "C) Decreases $V_{th}$ and decreases leakage",
-    "D) Increases $V_{th}$ and increases leakage"
+    "A) Gate-Oxide Leakage (Ig)",
+    "B) Subthreshold Conduction (Isub)",
+    "C) Reverse-Bias Junction Leakage (Ij)",
+    "D) Gate-Induced Drain Leakage (GIDL)"
   ],
-  "correct_option": "B) Increases $V_{th}$ and decreases leakage",
-  "why_wrong": "Engineers often confuse forward and reverse body bias, forgetting that reverse bias widens the depletion region.",
-  "explanation": "Reverse body bias (VBS < 0 for NMOS) increases the source-body reverse voltage, strengthening the body effect. This deepens the surface potential required for inversion, raising $V_{th}$ exponentially. Higher $V_{th}$ directly suppresses subthreshold leakage ($I_{off}$) during standby modes in PnR flows.",
-  "topic_num": 5,
+  "correct_option": "B) Subthreshold Conduction (Isub)",
+  "why_wrong": "Engineers often confuse thermal subthreshold leakage with GIDL or gate leakage, forgetting that Isub has an exponential temperature dependence.",
+  "explanation": "Subthreshold leakage (Isub) is the weak-inversion current flowing between drain and source when Vgs < Vth. It increases exponentially as threshold voltage scales down and temperature rises. In signoff STA (Tempus/PrimeTime), it directly dictates standby power and thermal runaway risks in nanometer FinFETs.",
+  "topic_num": 6,
   "badge": "FOUNDATIONS"
 }
