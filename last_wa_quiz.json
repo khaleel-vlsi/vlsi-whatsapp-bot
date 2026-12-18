@@ -1,14 +1,14 @@
 {
-  "question": "Which leakage component dominates in a 7nm FinFET sub-threshold region and scales exponentially with temperature and Vth?",
+  "question": "In a sub-threshold regime (Vgs < Vth), which statement best describes the drain current (Ids) behavior in a standard long-channel MOSFET model?",
   "options": [
-    "A) Gate-Oxide Leakage (Ig)",
-    "B) Subthreshold Conduction (Isub)",
-    "C) Reverse-Bias Junction Leakage (Ij)",
-    "D) Gate-Induced Drain Leakage (GIDL)"
+    "A) Ids is zero as the device is fully OFF",
+    "B) Ids depends exponentially on Vgs",
+    "C) Ids depends quadratically on Vgs",
+    "D) Ids is purely a leakage current constant"
   ],
-  "correct_option": "B) Subthreshold Conduction (Isub)",
-  "why_wrong": "Engineers often confuse thermal subthreshold leakage with GIDL or gate leakage, forgetting that Isub has an exponential temperature dependence.",
-  "explanation": "Subthreshold leakage (Isub) is the weak-inversion current flowing between drain and source when Vgs < Vth. It increases exponentially as threshold voltage scales down and temperature rises. In signoff STA (Tempus/PrimeTime), it directly dictates standby power and thermal runaway risks in nanometer FinFETs.",
-  "topic_num": 6,
+  "correct_option": "B) Ids depends exponentially on Vgs",
+  "why_wrong": "The trap is assuming the device is 'OFF' and thus non-conducting, ignoring the diffusion current component.",
+  "explanation": "While often ignored in logic gates, sub-threshold leakage is critical for STA and power analysis.\nIn ICC2/Innovus, this 'weak inversion' current determines static power consumption in low-Vt cells.\nModern FinFETs show significant sub-threshold conduction, impacting total leakage (Ioff) budgets.",
+  "topic_num": 7,
   "badge": "FOUNDATIONS"
 }
