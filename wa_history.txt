@@ -12,3 +12,4 @@ QUIZ #6/500 | FOUNDATIONS | Which leakage component dominates in a 7nm FinFET su
 CARD #5/500 | FOUNDATIONS | Threshold Voltage Tuning and Body Effect
 QUIZ #7/500 | FOUNDATIONS | In a sub-threshold regime (Vgs < Vth), which statement best describes the drain current (Ids) behavior in a standard long-channel MOSFET model?
 CARD #6/500 | FOUNDATIONS | Subthreshold Conduction and Leakage in Nanometer CMOS
+QUIZ #8/500 | FOUNDATIONS | How does Drain-Induced Barrier Lowering (DIBL) explicitly impact a digital CMOS inverter during static timing analysis?

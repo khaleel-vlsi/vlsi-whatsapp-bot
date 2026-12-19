@@ -1,14 +1,14 @@
 {
-  "question": "In a sub-threshold regime (Vgs < Vth), which statement best describes the drain current (Ids) behavior in a standard long-channel MOSFET model?",
+  "question": "How does Drain-Induced Barrier Lowering (DIBL) explicitly impact a digital CMOS inverter during static timing analysis?",
   "options": [
-    "A) Ids is zero as the device is fully OFF",
-    "B) Ids depends exponentially on Vgs",
-    "C) Ids depends quadratically on Vgs",
-    "D) Ids is purely a leakage current constant"
+    "A) Increases gate oxide capacitance",
+    "B) Decreases threshold voltage and increases $I_{dsat}$",
+    "C) Lengthens the effective channel length",
+    "D) Eliminates channel length modulation"
   ],
-  "correct_option": "B) Ids depends exponentially on Vgs",
-  "why_wrong": "The trap is assuming the device is 'OFF' and thus non-conducting, ignoring the diffusion current component.",
-  "explanation": "While often ignored in logic gates, sub-threshold leakage is critical for STA and power analysis.\nIn ICC2/Innovus, this 'weak inversion' current determines static power consumption in low-Vt cells.\nModern FinFETs show significant sub-threshold conduction, impacting total leakage (Ioff) budgets.",
-  "topic_num": 7,
+  "correct_option": "B) Decreases threshold voltage and increases $I_{dsat}$",
+  "why_wrong": "Engineers often confuse DIBL with channel length modulation, incorrectly thinking it only affects output impedance.",
+  "explanation": "DIBL occurs when high drain voltage lowers the source-drain potential barrier, effectively reducing $V_{th}$.\nIn advanced nodes, this increased drive current ($I_{dsat}$) speeds up cells but degrades subthreshold leakage.\nTool engines model this via advanced CCS/ECSM timing libraries sensitive to output net transition and load.",
+  "topic_num": 8,
   "badge": "FOUNDATIONS"
 }
