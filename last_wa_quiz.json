@@ -1,14 +1,14 @@
 {
-  "question": "How does Drain-Induced Barrier Lowering (DIBL) explicitly impact a digital CMOS inverter during static timing analysis?",
+  "question": "In a CMOS inverter, if the NMOS and PMOS threshold voltages increase while $V_{DD}$ remains constant, what happens to the Noise Margins ($NM_L$ and $NM_H$)?",
   "options": [
-    "A) Increases gate oxide capacitance",
-    "B) Decreases threshold voltage and increases $I_{dsat}$",
-    "C) Lengthens the effective channel length",
-    "D) Eliminates channel length modulation"
+    "A) Both $NM_L$ and $NM_H$ increase",
+    "B) Both $NM_L$ and $NM_H$ decrease",
+    "C) $NM_L$ increases, $NM_H$ decreases",
+    "D) Noise margins remain unchanged"
   ],
-  "correct_option": "B) Decreases threshold voltage and increases $I_{dsat}$",
-  "why_wrong": "Engineers often confuse DIBL with channel length modulation, incorrectly thinking it only affects output impedance.",
-  "explanation": "DIBL occurs when high drain voltage lowers the source-drain potential barrier, effectively reducing $V_{th}$.\nIn advanced nodes, this increased drive current ($I_{dsat}$) speeds up cells but degrades subthreshold leakage.\nTool engines model this via advanced CCS/ECSM timing libraries sensitive to output net transition and load.",
-  "topic_num": 8,
+  "correct_option": "B) Both $NM_L$ and $NM_H$ decrease",
+  "why_wrong": "Engineers often assume higher $V_{th}$ provides better noise immunity, forgetting it actually shrinks the valid logic swing and transition region.",
+  "explanation": "Higher $V_{th}$ shifts $V_{IL}$ higher and $V_{OH}$ lower (for NMOS), while shifting $V_{IH}$ lower and $V_{OL}$ higher (for PMOS). This compresses the transition region between switching thresholds, directly reducing both $NM_L$ and $NM_H$ in signoff timing and noise analysis.",
+  "topic_num": 9,
   "badge": "FOUNDATIONS"
 }
