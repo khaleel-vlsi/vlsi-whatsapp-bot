@@ -15,3 +15,4 @@ CARD #6/500 | FOUNDATIONS | Subthreshold Conduction and Leakage in Nanometer CMO
 QUIZ #8/500 | FOUNDATIONS | How does Drain-Induced Barrier Lowering (DIBL) explicitly impact a digital CMOS inverter during static timing analysis?
 CARD #7/500 | FOUNDATIONS | First-Order MOSFET DC Operating Equations
 QUIZ #9/500 | FOUNDATIONS | In a CMOS inverter, if the NMOS and PMOS threshold voltages increase while $V_{DD}$ remains constant, what happens to the Noise Margins ($NM_L$ and $NM_H$)?
+CARD #8/500 | FOUNDATIONS | Second-Order CMOS Effects: CLM & DIBL
