@@ -1,14 +1,14 @@
 {
-  "question": "In a CMOS inverter, if the NMOS and PMOS threshold voltages increase while $V_{DD}$ remains constant, what happens to the Noise Margins ($NM_L$ and $NM_H$)?",
+  "question": "Which power component is directly proportional to the output transition time (slew) of a CMOS gate during switching?",
   "options": [
-    "A) Both $NM_L$ and $NM_H$ increase",
-    "B) Both $NM_L$ and $NM_H$ decrease",
-    "C) $NM_L$ increases, $NM_H$ decreases",
-    "D) Noise margins remain unchanged"
+    "A) Dynamic capacitive power",
+    "B) Short-circuit power",
+    "C) Subthreshold leakage power",
+    "D) Gate-oxide leakage power"
   ],
-  "correct_option": "B) Both $NM_L$ and $NM_H$ decrease",
-  "why_wrong": "Engineers often assume higher $V_{th}$ provides better noise immunity, forgetting it actually shrinks the valid logic swing and transition region.",
-  "explanation": "Higher $V_{th}$ shifts $V_{IL}$ higher and $V_{OH}$ lower (for NMOS), while shifting $V_{IH}$ lower and $V_{OL}$ higher (for PMOS). This compresses the transition region between switching thresholds, directly reducing both $NM_L$ and $NM_H$ in signoff timing and noise analysis.",
-  "topic_num": 9,
+  "correct_option": "B) Short-circuit power",
+  "why_wrong": "Engineers often confuse dynamic capacitive power (CV^2f) as being slew-dependent, but capacitance depends on load, whereas direct-path short-circuit current increases when both NMOS and PMOS are simultaneously ON longer due to slow input slews.",
+  "explanation": "1. Short-circuit power occurs when both NMOS and PMOS conduct a direct path from VDD to VSS during input signal transitions.\n2. Slower input slews widen this overlap window, drastically increasing short-circuit dissipation, which EDA tools estimate during power signoff.\n3. Optimizing transition times via buffer sizing in physical design directly controls this component.",
+  "topic_num": 10,
   "badge": "FOUNDATIONS"
 }
