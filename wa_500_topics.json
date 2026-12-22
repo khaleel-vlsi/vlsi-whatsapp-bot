@@ -62,7 +62,7 @@
       "id": 9,
       "badge": "FOUNDATIONS",
       "topic": "CMOS Inverter VTC (Voltage Transfer Characteristic) and Noise Margins",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {

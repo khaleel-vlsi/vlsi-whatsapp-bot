@@ -17,3 +17,4 @@ CARD #7/500 | FOUNDATIONS | First-Order MOSFET DC Operating Equations
 QUIZ #9/500 | FOUNDATIONS | In a CMOS inverter, if the NMOS and PMOS threshold voltages increase while $V_{DD}$ remains constant, what happens to the Noise Margins ($NM_L$ and $NM_H$)?
 CARD #8/500 | FOUNDATIONS | Second-Order CMOS Effects: CLM & DIBL
 QUIZ #10/500 | FOUNDATIONS | Which power component is directly proportional to the output transition time (slew) of a CMOS gate during switching?
+CARD #9/500 | FOUNDATIONS | CMOS Inverter VTC and Noise Margins
