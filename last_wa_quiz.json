@@ -1,14 +1,14 @@
 {
-  "question": "Which power component is directly proportional to the output transition time (slew) of a CMOS gate during switching?",
+  "question": "In an RC tree, what does the Elmore delay to node $i$ strictly represent?",
   "options": [
-    "A) Dynamic capacitive power",
-    "B) Short-circuit power",
-    "C) Subthreshold leakage power",
-    "D) Gate-oxide leakage power"
+    "A) The exact 50% propagation delay of the RC network",
+    "B) An upper bound (first-moment approximation) of the step response delay",
+    "C) The exact worst-case slew rate at node $i$",
+    "D) The time constant of the dominant pole only"
   ],
-  "correct_option": "B) Short-circuit power",
-  "why_wrong": "Engineers often confuse dynamic capacitive power (CV^2f) as being slew-dependent, but capacitance depends on load, whereas direct-path short-circuit current increases when both NMOS and PMOS are simultaneously ON longer due to slow input slews.",
-  "explanation": "1. Short-circuit power occurs when both NMOS and PMOS conduct a direct path from VDD to VSS during input signal transitions.\n2. Slower input slews widen this overlap window, drastically increasing short-circuit dissipation, which EDA tools estimate during power signoff.\n3. Optimizing transition times via buffer sizing in physical design directly controls this component.",
-  "topic_num": 10,
+  "correct_option": "B) An upper bound (first-moment approximation) of the step response delay",
+  "why_wrong": "Engineers often mistake Elmore delay for an exact 50% threshold delay, whereas it mathematically computes the first moment of the impulse response, serving as an upper bound.",
+  "explanation": "Elmore delay calculates the sum of time constants $R_{ik} C_k$ for all capacitors in the tree relative to the source. While efficient for early-stage STA and P&R buffering, it loses accuracy with broad, highly meshed trees or fast input slews.",
+  "topic_num": 11,
   "badge": "FOUNDATIONS"
 }
