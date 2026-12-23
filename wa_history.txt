@@ -19,3 +19,4 @@ CARD #8/500 | FOUNDATIONS | Second-Order CMOS Effects: CLM & DIBL
 QUIZ #10/500 | FOUNDATIONS | Which power component is directly proportional to the output transition time (slew) of a CMOS gate during switching?
 CARD #9/500 | FOUNDATIONS | CMOS Inverter VTC and Noise Margins
 QUIZ #11/500 | FOUNDATIONS | In an RC tree, what does the Elmore delay to node $i$ strictly represent?
+CARD #10/500 | FOUNDATIONS | Power Dissipation Fundamentals in ASIC Design

@@ -69,7 +69,7 @@
       "id": 10,
       "badge": "FOUNDATIONS",
       "topic": "Dynamic Power, Static Power, and Short-Circuit Power Dissipation",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
