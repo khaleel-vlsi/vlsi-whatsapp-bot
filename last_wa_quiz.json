@@ -1,14 +1,14 @@
 {
-  "question": "In an RC tree, what does the Elmore delay to node $i$ strictly represent?",
+  "question": "What happens to the logical effort (g) of a static CMOS NOR2 gate if its PMOS width is doubled to balance rise/fall times?",
   "options": [
-    "A) The exact 50% propagation delay of the RC network",
-    "B) An upper bound (first-moment approximation) of the step response delay",
-    "C) The exact worst-case slew rate at node $i$",
-    "D) The time constant of the dominant pole only"
+    "A) g increases",
+    "B) g decreases",
+    "C) g remains unchanged",
+    "D) g becomes zero"
   ],
-  "correct_option": "B) An upper bound (first-moment approximation) of the step response delay",
-  "why_wrong": "Engineers often mistake Elmore delay for an exact 50% threshold delay, whereas it mathematically computes the first moment of the impulse response, serving as an upper bound.",
-  "explanation": "Elmore delay calculates the sum of time constants $R_{ik} C_k$ for all capacitors in the tree relative to the source. While efficient for early-stage STA and P&R buffering, it loses accuracy with broad, highly meshed trees or fast input slews.",
-  "topic_num": 11,
+  "correct_option": "A) g increases",
+  "why_wrong": "Engineers often confuse sizing with logical effort, assuming wider transistors reduce effort.",
+  "explanation": "Logical effort is a intrinsic property of a topology, defined as the ratio of its input capacitance to that of an inverter delivering the same output current. Doubling PMOS width increases input capacitance and worsens worst-case input capacitance, raising 'g'.",
+  "topic_num": 12,
   "badge": "FOUNDATIONS"
 }
