@@ -22,3 +22,4 @@ QUIZ #11/500 | FOUNDATIONS | In an RC tree, what does the Elmore delay to node $
 CARD #10/500 | FOUNDATIONS | Power Dissipation Fundamentals in ASIC Design
 QUIZ #12/500 | FOUNDATIONS | What happens to the logical effort (g) of a static CMOS NOR2 gate if its PMOS width is doubled to balance rise/fall times?
 CARD #11/500 | FOUNDATIONS | Elmore Delay RC Tree Modeling
+QUIZ #13/500 | FOUNDATIONS | In a 2-stage async synchronizer, why does increasing the MTBF exponentially reduce failure probability?

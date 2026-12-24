@@ -1,14 +1,14 @@
 {
-  "question": "What happens to the logical effort (g) of a static CMOS NOR2 gate if its PMOS width is doubled to balance rise/fall times?",
+  "question": "In a 2-stage async synchronizer, why does increasing the MTBF exponentially reduce failure probability?",
   "options": [
-    "A) g increases",
-    "B) g decreases",
-    "C) g remains unchanged",
-    "D) g becomes zero"
+    "A) It increases combinational delay",
+    "B) It exponentially reduces metastability probability",
+    "C) It lowers the clock frequency",
+    "D) It increases setup time margin"
   ],
-  "correct_option": "A) g increases",
-  "why_wrong": "Engineers often confuse sizing with logical effort, assuming wider transistors reduce effort.",
-  "explanation": "Logical effort is a intrinsic property of a topology, defined as the ratio of its input capacitance to that of an inverter delivering the same output current. Doubling PMOS width increases input capacitance and worsens worst-case input capacitance, raising 'g'.",
-  "topic_num": 12,
+  "correct_option": "B) It exponentially reduces metastability probability",
+  "why_wrong": "Candidates often confuse synchronizer chain depth with reducing combinational logic delay rather than resolving settled states.",
+  "explanation": "Each extra FF stage provides an additional full clock cycle for a metastable state to exponentially decay toward '0' or '1'. In STA/signoff tools, MTBF is modeled as a function of data/clock rates and resolution time constants (Tau). Insufficient resolution time drastically raises failure rates in high-speed designs.",
+  "topic_num": 13,
   "badge": "FOUNDATIONS"
 }
