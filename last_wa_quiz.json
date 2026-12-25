@@ -1,14 +1,14 @@
 {
-  "question": "In a 2-stage async synchronizer, why does increasing the MTBF exponentially reduce failure probability?",
+  "question": "Why are PMOS transistors typically wider than NMOS transistors in a standard static CMOS inverter for balanced rise/fall times?",
   "options": [
-    "A) It increases combinational delay",
-    "B) It exponentially reduces metastability probability",
-    "C) It lowers the clock frequency",
-    "D) It increases setup time margin"
+    "A) PMOS has higher electron mobility",
+    "B) PMOS has lower hole mobility",
+    "C) To reduce gate oxide capacitance",
+    "D) To minimize short-circuit current"
   ],
-  "correct_option": "B) It exponentially reduces metastability probability",
-  "why_wrong": "Candidates often confuse synchronizer chain depth with reducing combinational logic delay rather than resolving settled states.",
-  "explanation": "Each extra FF stage provides an additional full clock cycle for a metastable state to exponentially decay toward '0' or '1'. In STA/signoff tools, MTBF is modeled as a function of data/clock rates and resolution time constants (Tau). Insufficient resolution time drastically raises failure rates in high-speed designs.",
-  "topic_num": 13,
+  "correct_option": "B) PMOS has lower hole mobility",
+  "why_wrong": "Engineers often confuse carrier types, mistakenly thinking electrons (NMOS) are slower than holes.",
+  "explanation": "Holes are the majority carriers in PMOS devices and exhibit roughly 2-3x lower mobility than electrons in NMOS. To achieve equal drive strength and symmetric rise/fall propagation delays, the PMOS width must be scaled up.\nIn physical design (Innovus/ICC2), this β-ratio adjustment is critical for meeting slew and setup/hold timing targets across PVT corners.",
+  "topic_num": 14,
   "badge": "FOUNDATIONS"
 }
