@@ -25,3 +25,4 @@ CARD #11/500 | FOUNDATIONS | Elmore Delay RC Tree Modeling
 QUIZ #13/500 | FOUNDATIONS | In a 2-stage async synchronizer, why does increasing the MTBF exponentially reduce failure probability?
 CARD #12/500 | FOUNDATIONS | Logical and Electrical Effort in Sizing
 QUIZ #14/500 | FOUNDATIONS | Why are PMOS transistors typically wider than NMOS transistors in a standard static CMOS inverter for balanced rise/fall times?
+CARD #13/500 | FOUNDATIONS | Combinational Logic, Sequential Latches & Metastability

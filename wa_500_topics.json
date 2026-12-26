@@ -90,7 +90,7 @@
       "id": 13,
       "badge": "FOUNDATIONS",
       "topic": "Combinational vs. Sequential Logic Design and Metastability Mitigation",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
