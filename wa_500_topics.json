@@ -97,7 +97,7 @@
       "id": 14,
       "badge": "FOUNDATIONS",
       "topic": "Static CMOS Gate Design: Pull-Up (PMOS) and Pull-Down (NMOS) Topologies",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
