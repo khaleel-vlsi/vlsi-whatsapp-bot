@@ -1,14 +1,14 @@
 {
-  "question": "In a pass transistor logic (PTG) string, what is the primary limit on cascading multiple NMOS switches without buffering?",
+  "question": "In a cascaded Domino logic chain, why is a static CMOS inverter typically placed between successive stages?",
   "options": [
-    "A) Dynamic power dissipation",
-    "B) Threshold voltage drop ($V_{TN}$)",
-    "C) Short-circuit current",
-    "D) Area overhead"
+    "A) To increase the dynamic power consumption",
+    "B) To prevent charge sharing during evaluation",
+    "C) To invert the monotonic output for the next stage",
+    "D) To eliminate the need for a precharge clock"
   ],
-  "correct_option": "B) Threshold voltage drop ($V_{TN}$)",
-  "why_wrong": "Engineers often confuse dynamic power with logic-level degradation, forgetting that NMOS cannot pass a strong '1'.",
-  "explanation": "An NMOS pass transistor degrades a high input by $V_{TN}$ due to body effect. Cascading multiple NMOS gates severely reduces the output voltage, eroding noise margins and stalling downstream CMOS gates in physical design.",
-  "topic_num": 15,
+  "correct_option": "C) To invert the monotonic output for the next stage",
+  "why_wrong": "Engineers often confuse Domino logic's inverter with noise margin fixes, but its primary topological role is handling signal monotonicity.",
+  "explanation": "Domino logic outputs only transition in one direction (monotonic 1-to-0 during precharge, 0-to-1 during evaluation). Cascading stages require intervening static inverters to restore valid logic levels and alternate input polarities for subsequent dynamic blocks.",
+  "topic_num": 16,
   "badge": "FOUNDATIONS"
 }

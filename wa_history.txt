@@ -28,3 +28,4 @@ QUIZ #14/500 | FOUNDATIONS | Why are PMOS transistors typically wider than NMOS 
 CARD #13/500 | FOUNDATIONS | Combinational Logic, Sequential Latches & Metastability
 QUIZ #15/500 | FOUNDATIONS | In a pass transistor logic (PTG) string, what is the primary limit on cascading multiple NMOS switches without buffering?
 CARD #14/500 | FOUNDATIONS | Static CMOS Gate Pull-Up & Pull-Down Topologies
+QUIZ #16/500 | FOUNDATIONS | In a cascaded Domino logic chain, why is a static CMOS inverter typically placed between successive stages?
