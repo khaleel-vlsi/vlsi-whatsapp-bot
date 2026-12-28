@@ -1,14 +1,14 @@
 {
-  "question": "In a cascaded Domino logic chain, why is a static CMOS inverter typically placed between successive stages?",
+  "question": "In STA, why does a transparent latch-based design often tolerate worse clock jitter than an equivalent flip-flop design?",
   "options": [
-    "A) To increase the dynamic power consumption",
-    "B) To prevent charge sharing during evaluation",
-    "C) To invert the monotonic output for the next stage",
-    "D) To eliminate the need for a precharge clock"
+    "A) Latches have zero setup time",
+    "B) Time borrowing absorbs jitter",
+    "C) Latch enable is always faster",
+    "D) Clock-to-Q is negative"
   ],
-  "correct_option": "C) To invert the monotonic output for the next stage",
-  "why_wrong": "Engineers often confuse Domino logic's inverter with noise margin fixes, but its primary topological role is handling signal monotonicity.",
-  "explanation": "Domino logic outputs only transition in one direction (monotonic 1-to-0 during precharge, 0-to-1 during evaluation). Cascading stages require intervening static inverters to restore valid logic levels and alternate input polarities for subsequent dynamic blocks.",
-  "topic_num": 16,
+  "correct_option": "B) Time borrowing absorbs jitter",
+  "why_wrong": "A common trap is assuming latches have zero setup time, but setup violation simply shifts into the adjacent phase via borrowing.",
+  "explanation": "Transparent latches allow combinational logic paths to borrow time across phase boundaries. If a previous stage arrives late due to clock jitter, the current transparent phase absorbs the slack, shielding the path from immediate failure unlike rigid flip-flop setups.",
+  "topic_num": 17,
   "badge": "FOUNDATIONS"
 }
