@@ -1,14 +1,14 @@
 {
-  "question": "In STA, why does a transparent latch-based design often tolerate worse clock jitter than an equivalent flip-flop design?",
+  "question": "Which specific CDC topology is required when transferring a multi-bit control bus across asynchronous clock domains without stalling?",
   "options": [
-    "A) Latches have zero setup time",
-    "B) Time borrowing absorbs jitter",
-    "C) Latch enable is always faster",
-    "D) Clock-to-Q is negative"
+    "A) Standard 2-flop synchronizer chain",
+    "B) Multiplexed / Data-Mux synchronizer",
+    "C) Pulse handshake synchronizer",
+    "D) Dual-port asynchronous RAM"
   ],
-  "correct_option": "B) Time borrowing absorbs jitter",
-  "why_wrong": "A common trap is assuming latches have zero setup time, but setup violation simply shifts into the adjacent phase via borrowing.",
-  "explanation": "Transparent latches allow combinational logic paths to borrow time across phase boundaries. If a previous stage arrives late due to clock jitter, the current transparent phase absorbs the slack, shielding the path from immediate failure unlike rigid flip-flop setups.",
-  "topic_num": 17,
+  "correct_option": "B) Multiplexed / Data-Mux synchronizer",
+  "why_wrong": "A standard 2-flop synchronizer causes bit-skew corruption on multi-bit buses due to independent routing delays.",
+  "explanation": "Multi-bit control buses require a data-mux (or load-enable) scheme where data is held static while a single-bit toggle synchronizes the valid signal.\nIn STA, the data paths are treated as false paths or multi-cycle paths, while the control toggle path gets strict latency checks.\nFailing to use this topology leads to intermediate, undefined intermediate states being captured in the destination domain.",
+  "topic_num": 18,
   "badge": "FOUNDATIONS"
 }
