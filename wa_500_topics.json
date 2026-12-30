@@ -118,7 +118,7 @@
       "id": 17,
       "badge": "FOUNDATIONS",
       "topic": "Latch vs. Flip-Flop Topologies and Clock-to-Q Timing Derivations",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
