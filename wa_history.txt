@@ -34,3 +34,4 @@ QUIZ #17/500 | FOUNDATIONS | In STA, why does a transparent latch-based design o
 CARD #16/500 | FOUNDATIONS | Domino and Zipper Dynamic CMOS Logic
 QUIZ #18/500 | FOUNDATIONS | Which specific CDC topology is required when transferring a multi-bit control bus across asynchronous clock domains without stalling?
 CARD #17/500 | FOUNDATIONS | Latch vs Flip-Flop Topologies and Timing
+QUIZ #19/500 | FOUNDATIONS | What happens in Verilog when a blocking (=) and non-blocking (<=) assignment update the same variable in the same active region?

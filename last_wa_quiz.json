@@ -1,14 +1,14 @@
 {
-  "question": "Which specific CDC topology is required when transferring a multi-bit control bus across asynchronous clock domains without stalling?",
+  "question": "What happens in Verilog when a blocking (=) and non-blocking (<=) assignment update the same variable in the same active region?",
   "options": [
-    "A) Standard 2-flop synchronizer chain",
-    "B) Multiplexed / Data-Mux synchronizer",
-    "C) Pulse handshake synchronizer",
-    "D) Dual-port asynchronous RAM"
+    "A) Race condition and unpredictable simulation results",
+    "B) Non-blocking always wins due to scheduling priority",
+    "C) Compilation error due to multiple driver conflict",
+    "D) Blocking assignment takes precedence deterministically"
   ],
-  "correct_option": "B) Multiplexed / Data-Mux synchronizer",
-  "why_wrong": "A standard 2-flop synchronizer causes bit-skew corruption on multi-bit buses due to independent routing delays.",
-  "explanation": "Multi-bit control buses require a data-mux (or load-enable) scheme where data is held static while a single-bit toggle synchronizes the valid signal.\nIn STA, the data paths are treated as false paths or multi-cycle paths, while the control toggle path gets strict latency checks.\nFailing to use this topology leads to intermediate, undefined intermediate states being captured in the destination domain.",
-  "topic_num": 18,
+  "correct_option": "A) Race condition and unpredictable simulation results",
+  "why_wrong": "Engineers often assume non-blocking assignments have scheduling priority over blocking ones, but mixing them on the same net causes a strict race condition.",
+  "explanation": "Mixing blocking and non-blocking assignments to the same variable violates standard RTL coding guidelines. It creates simulation race conditions where results depend on execution order in the active vs NBA regions. This causes simulation-synthesis mismatches, leading to catastrophic functional bugs in P&R tools like Innovus.",
+  "topic_num": 19,
   "badge": "FOUNDATIONS"
 }
