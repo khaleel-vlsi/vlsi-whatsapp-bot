@@ -125,7 +125,7 @@
       "id": 18,
       "badge": "FOUNDATIONS",
       "topic": "Synchronous Design Principles and Clock Domain Crossing (CDC) Basics",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
