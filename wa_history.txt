@@ -36,3 +36,4 @@ QUIZ #18/500 | FOUNDATIONS | Which specific CDC topology is required when transf
 CARD #17/500 | FOUNDATIONS | Latch vs Flip-Flop Topologies and Timing
 QUIZ #19/500 | FOUNDATIONS | What happens in Verilog when a blocking (=) and non-blocking (<=) assignment update the same variable in the same active region?
 CARD #18/500 | FOUNDATIONS | CDC Basics in Synchronous ASIC Design
+QUIZ #20/500 | FOUNDATIONS | What happens in STA if a multi-cycle path spans across a sequential element modeled with blocking assignments in RTL?

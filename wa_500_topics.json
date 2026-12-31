@@ -140,7 +140,7 @@
       "badge": "FOUNDATIONS",
       "topic": "Blocking vs. Non-Blocking Assignments in Verilog RTL",
       "card_done": false,
-      "quiz_done": false
+      "quiz_done": true
     },
     {
       "id": 21,

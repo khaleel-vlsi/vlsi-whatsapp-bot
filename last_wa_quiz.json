@@ -1,14 +1,14 @@
 {
-  "question": "What happens in Verilog when a blocking (=) and non-blocking (<=) assignment update the same variable in the same active region?",
+  "question": "What happens in STA if a multi-cycle path spans across a sequential element modeled with blocking assignments in RTL?",
   "options": [
-    "A) Race condition and unpredictable simulation results",
-    "B) Non-blocking always wins due to scheduling priority",
-    "C) Compilation error due to multiple driver conflict",
-    "D) Blocking assignment takes precedence deterministically"
+    "A) STA automatically resolves race conditions",
+    "B) Non-deterministic simulation-synthesis mismatches",
+    "C) It strictly enforces zero-delay combinational logic",
+    "D) DC/Genus optimizes out the sequential element"
   ],
-  "correct_option": "A) Race condition and unpredictable simulation results",
-  "why_wrong": "Engineers often assume non-blocking assignments have scheduling priority over blocking ones, but mixing them on the same net causes a strict race condition.",
-  "explanation": "Mixing blocking and non-blocking assignments to the same variable violates standard RTL coding guidelines. It creates simulation race conditions where results depend on execution order in the active vs NBA regions. This causes simulation-synthesis mismatches, leading to catastrophic functional bugs in P&R tools like Innovus.",
-  "topic_num": 19,
+  "correct_option": "B) Non-deterministic simulation-synthesis mismatches",
+  "why_wrong": "Engineers often assume synthesis tools magically fix blocking assignment hazards in sequential blocks.",
+  "explanation": "Blocking assignments (=) inside always @(posedge clk) infer combinational logic or race conditions depending on evaluation order. During physical design, this causes simulation-synthesis mismatches because EDA tools infer edge-triggered registers while the RTL executed like combinational gates. STA will evaluate setup/hold against unpredictable netlistarcs, causing silicon functional failures.",
+  "topic_num": 20,
   "badge": "FOUNDATIONS"
 }
