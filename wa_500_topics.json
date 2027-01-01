@@ -132,7 +132,7 @@
       "id": 19,
       "badge": "FOUNDATIONS",
       "topic": "Verilog HDL Syntax, Simulation Semantics, and Event-Driven Execution",
-      "card_done": false,
+      "card_done": true,
       "quiz_done": true
     },
     {
