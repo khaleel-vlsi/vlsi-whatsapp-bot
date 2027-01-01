@@ -1,14 +1,14 @@
 {
-  "question": "What happens in STA if a multi-cycle path spans across a sequential element modeled with blocking assignments in RTL?",
+  "question": "In combinational always blocks, what occurs if a signal is omitted from the sensitivity list?",
   "options": [
-    "A) STA automatically resolves race conditions",
-    "B) Non-deterministic simulation-synthesis mismatches",
-    "C) It strictly enforces zero-delay combinational logic",
-    "D) DC/Genus optimizes out the sequential element"
+    "A) Simulation matches synthesis",
+    "B) Simulation mismatch & inferred latches",
+    "C) Post-route timing improves automatically",
+    "D) Combinational loop is created instantly"
   ],
-  "correct_option": "B) Non-deterministic simulation-synthesis mismatches",
-  "why_wrong": "Engineers often assume synthesis tools magically fix blocking assignment hazards in sequential blocks.",
-  "explanation": "Blocking assignments (=) inside always @(posedge clk) infer combinational logic or race conditions depending on evaluation order. During physical design, this causes simulation-synthesis mismatches because EDA tools infer edge-triggered registers while the RTL executed like combinational gates. STA will evaluate setup/hold against unpredictable netlistarcs, causing silicon functional failures.",
-  "topic_num": 20,
+  "correct_option": "B) Simulation mismatch & inferred latches",
+  "why_wrong": "Engineers often assume synthesis tools ignore sensitivity lists, forgetting simulation relies on them.",
+  "explanation": "Omitting signals causes simulation to miss updates while synthesis infers latches due to incomplete sensitivity. Modern DC/Genus will flag latch warnings, creating severe QoR risks in ICC2/Innovus. Always use @(*) for pure combinational logic to prevent functional mismatches.",
+  "topic_num": 21,
   "badge": "FOUNDATIONS"
 }
