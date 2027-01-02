@@ -39,3 +39,4 @@ CARD #18/500 | FOUNDATIONS | CDC Basics in Synchronous ASIC Design
 QUIZ #20/500 | FOUNDATIONS | What happens in STA if a multi-cycle path spans across a sequential element modeled with blocking assignments in RTL?
 CARD #19/500 | FOUNDATIONS | Verilog Event-Driven Simulation and Delta Cycles
 QUIZ #21/500 | FOUNDATIONS | In combinational always blocks, what occurs if a signal is omitted from the sensitivity list?
+CARD #20/500 | FOUNDATIONS | Blocking Vs Non-Blocking Assignments in Verilog
